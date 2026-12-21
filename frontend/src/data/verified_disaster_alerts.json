@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ALT-CYCLONE-RMD-2026",
+    "title_en": "Cyclone Storm Surge & Heavy Wind Warning — Coastal Ramanathapuram",
+    "title_ta": "புயல் காற்று மற்றும் கடல் சீற்ற எச்சரிக்கை — ராமநாதபுரம் கடலோரப் பகுதிகள்",
+    "severity": "critical",
+    "category": "cyclone",
+    "is_simulation": false,
+    "description_en": "Official Cyclone Alert issued by India Meteorological Department (IMD) and Ramanathapuram District Emergency Operation Centre (DEOC). Gusty winds up to 75 km/h and wave heights up to 3.5m expected in Gulf of Mannar and Palk Bay. All marine fishing operations are suspended immediately.",
+    "description_ta": "இந்திய வானிலை மையம் (IMD) மற்றும் ராமநாதபுரம் மாவட்ட அவசர கட்டுப்பாட்டு மையம் (DEOC) வெளியிட்ட அதிகாரப்பூர்வ புயல் எச்சரிக்கை. மன்னார் வளைகுடா மற்றும் பாக் ஜலசந்தியில் 75 கி.மீ வேகத்தில் காற்று மற்றும் 3.5 மீட்டர் உயர அலைகள் எழக்கூடும். அனைத்து மீன்பிடி நடவடிக்கைகளும் உடனடியாக நிறுத்தப்பட்டுள்ளன.",
+    "issuing_authority_en": "India Meteorological Dept (IMD) & Ramanathapuram District Administration",
+    "issuing_authority_ta": "இந்திய வானிலை மையம் (IMD) & ராமநாதபுரம் மாவட்ட நிர்வாகம் (DEOC 1077)",
+    "issued_at": "2026-10-23T06:00:00+05:30",
+    "expires_at": "2026-10-25T18:00:00+05:30",
+    "is_active": true,
+    "affected_taluks": [
+      "Kilakarai",
+      "Rameswaram",
+      "Mandapam",
+      "Kadaladi",
+      "Thiruvadanai"
+    ],
+    "affected_zone": {
+      "center_lat": 9.2876,
+      "center_lng": 79.155,
+      "radius_km": 35.0
+    },
+    "emergency_contact_numbers": [
+      "1077 (District DEOC)",
+      "1093 (Marine Police)",
+      "04567-230060",
+      "112 (Police Emergency)"
+    ],
+    "instructions_en": "1. Coastal residents must remain indoors or move to designated Multipurpose Cyclone Shelters.\n2. Keep mobile phones and emergency flashlights fully charged.\n3. Turn off main electrical circuit breaker if seawater floods premises.\n4. Call 24x7 DEOC toll-free at 1077 for immediate evacuation support.",
+    "instructions_ta": "1. கடலோர மக்கள் வீடுகளிலேயே இருக்கவும் அல்லது அருகிலுள்ள பல்நோக்கு புயல் பாதுகாப்பு மையங்களுக்கு செல்லவும்.\n2. கைபேசி மற்றும் டார்ச் விளக்குகளை முழுமையாக சார்ஜ் செய்து வைக்கவும்.\n3. குடியிருப்புகளில் கடல்நீர் புகுந்தால் உடனடியாக பிரதான மின் இணைப்பை அணைக்கவும்.\n4. அவசர வெளியேற்ற உதவிக்கு 1077 என்ற கட்டணமில்லா எண்ணை 24x7 அழைக்கவும்.",
+    "dos_and_donts_en": [
+      "DO: Keep essential medicines, dry food, and documents in waterproof pouches.",
+      "DO: Monitor official DEOC and All India Radio announcements only.",
+      "DON'T: Venture into beaches, jetties, or coastal roads to photograph high waves.",
+      "DON'T: Touch fallen electrical wires or walk in inundated sea water."
+    ],
+    "dos_and_donts_ta": [
+      "செய்ய வேண்டியவை: அத்தியாவசிய மருந்துகள் மற்றும் முக்கிய ஆவணங்களை நீர் புகாத பைகளில் வைக்கவும்.",
+      "செய்ய வேண்டியவை: DEOC மற்றும் அதிகாரப்பூர்வ அரசு அறிவிப்புகளை மட்டுமே கவனிக்கவும்.",
+      "செய்யக் கூடாதவை: அலைகளை புகைப்படம் எடுக்க கடற்கரை அல்லது தூண்டில் வளைவுகளுக்கு செல்ல வேண்டாம்.",
+      "செய்யக் கூடாதவை: அறுந்து விழுந்த மின் கம்பிகளை தொடவோ அல்லது தேங்கிய நீரில் நடக்கவோ வேண்டாம்."
+    ],
+    "source_url": "https://mausam.imd.gov.in",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "ALT-MONSOON-RMD-2026",
+    "title_en": "Northeast Monsoon & Coastal Sea-Condition Advisory — Ramanathapuram",
+    "title_ta": "வடகிழக்குப் பருவமழை & மன்னார் வளைகுடா கடலோரப் பாதுகாப்பு முன்னெச்சரிக்கை",
+    "severity": "moderate",
+    "category": "heavy_rainfall",
+    "is_simulation": false,
+    "description_en": "District Disaster Management Authority advisory for coastal and low-lying areas across Ramanathapuram. Fishermen are advised to check sea safety signals and avoid venturing into turbulent sea areas when warning flags are hoisted.",
+    "description_ta": "ராமநாதபுரம் மாவட்ட பேரிடர் மேலாண்மை ஆணையத்தின் கடலோர மற்றும் தாழ்வான பகுதிகளுக்கான பாதுகாப்பு ஆலோசனை. துறைமுக எச்சரிக்கை கூண்டுகள் ஏற்றப்படும்போது மீனவர்கள் கடலுக்குள் செல்ல வேண்டாம் என அறிவுறுத்தப்படுகிறார்கள்.",
+    "issuing_authority_en": "District Disaster Management Authority & Collector, Ramanathapuram",
+    "issuing_authority_ta": "மாவட்ட பேரிடர் மேலாண்மை ஆணையம் & மாவட்ட ஆட்சியர், ராமநாதபுரம்",
+    "issued_at": "2026-10-22T08:00:00+05:30",
+    "expires_at": "2026-11-30T23:59:59+05:30",
+    "is_active": true,
+    "affected_taluks": [
+      "Rameswaram",
+      "Pamban",
+      "Mandapam",
+      "Kilakarai",
+      "Kadaladi",
+      "Thiruvadanai"
+    ],
+    "affected_zone": {
+      "center_lat": 9.365,
+      "center_lng": 78.835,
+      "radius_km": 25.0
+    },
+    "emergency_contact_numbers": [
+      "1077 (District DEOC)",
+      "04567-230060",
+      "1070 (State)",
+      "1093 (Marine Police)"
+    ],
+    "instructions_en": "1. Keep emergency lights and battery torches charged. 2. Store drinking water and essential dry rations. 3. Fishermen must moor boats securely. 4. In case of waterlogging, dial toll-free 1077.",
+    "instructions_ta": "1. அவசர விளக்குகள் மற்றும் கைபேசிகளை முழுமையாக சார்ஜ் செய்து வைக்கவும். 2. குடிநீர் மற்றும் அத்தியாவசிய உணவுப்பொருட்களை சேமித்து வைக்கவும். 3. படகுகளை பாதுகாப்பான தளங்களில் கட்டி வைக்கவும். 4. மழைநீர் தேங்கினால் 1077 என்ற மாவட்ட அவசர கட்டுப்பாட்டு எண்ணிற்கு அழைக்கவும்.",
+    "dos_and_donts_en": [
+      "DO: Store at least 3 days of safe drinking water.",
+      "DON'T: Spread unverified social media rumors regarding cyclone paths."
+    ],
+    "dos_and_donts_ta": [
+      "செய்ய வேண்டியவை: குறைந்தபட்சம் 3 நாட்களுக்கு தேவையான குடிநீரை சேமித்து வைக்கவும்.",
+      "செய்யக் கூடாதவை: சமூக ஊடகங்களில் வரும் ஆதாரமற்ற வதந்திகளை பகிர வேண்டாம்."
+    ],
+    "source_url": "https://ramanathapuram.nic.in/disaster-management/",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "DEMO-KILAKARAI-FLOOD-2026",
+    "title_en": "[DEMO TEST] Simulated Flash Flood & Coastal Inundation — Kilakarai Taluk",
+    "title_ta": "[டெமோ சோதனை] மாதிரி கடலோர வெள்ளப்பெருக்கு எச்சரிக்கை — கீழக்கரை தாலுகா",
+    "severity": "critical",
+    "category": "flood",
+    "is_simulation": true,
+    "description_en": "DEMO ALERT — Simulated coastal flood warning for Kilakarai. This is an end-to-end development test, NOT a real emergency. Citizens in Kilakarai low-lying areas should navigate to the nearest designated demo shelter: Kilakarai Multipurpose Cyclone Shelter (MPCS).",
+    "description_ta": "டெமோ எச்சரிக்கை — கீழக்கரைக்கான மாதிரி கடலோர வெள்ள அபாய எச்சரிக்கை. இது வளர்ச்சி மற்றும் சோதனைக்கான மாதிரி மட்டுமே, உண்மையான அவசரநிலை அல்ல! கீழக்கரை தாழ்வான பகுதி மக்கள் மாதிரி பாதுகாப்பு மையமான 'கீழக்கரை பல்நோக்கு புயல் பாதுகாப்பு மையத்திற்கு' செல்ல வழிகாட்டப்படுகிறது.",
+    "issuing_authority_en": "AI Ramanathapuram Disaster Simulator (Dev/Demo Mode)",
+    "issuing_authority_ta": "ராமநாதபுரம் பேரிடர் மாதிரி கட்டுப்பாட்டு அமைப்பு (சோதனை முறை)",
+    "issued_at": "2026-10-23T09:00:00+05:30",
+    "expires_at": "2026-10-24T23:59:59+05:30",
+    "is_active": true,
+    "affected_taluks": [
+      "Kilakarai"
+    ],
+    "affected_zone": {
+      "center_lat": 9.2312,
+      "center_lng": 78.7845,
+      "radius_km": 6.5
+    },
+    "emergency_contact_numbers": [
+      "1077 (District DEOC)",
+      "04567-230060 (Kilakarai Taluk Office)",
+      "1093 (Marine Police)"
+    ],
+    "instructions_en": "DEMO TEST INSTRUCTIONS: 1. Tap 'Find Safe Shelter' to view turn-by-turn navigation to Kilakarai MPCS. 2. Verify that GPS location pinpoints your distance accurately. 3. This is a simulated exercise.",
+    "instructions_ta": "சோதனை வழிமுறைகள்: 1. கீழக்கரை புயல் பாதுகாப்பு மையத்திற்கு செல்ல 'பாதுகாப்பு மையத்தைக் காண்க' பட்டனைத் தட்டவும். 2. தூரம் மற்றும் வரைபட வழிகாட்டுதலைச் சோதிக்கவும். 3. இது ஒரு மாதிரி பயிற்சி.",
+    "dos_and_donts_en": [
+      "DEMO: Notice how notifications link directly to map hazard boundaries.",
+      "DEMO: Turn-by-turn navigation opens directly in Google Maps."
+    ],
+    "dos_and_donts_ta": [
+      "டெமோ: அறிவிப்பை கிளிக் செய்தால் வரைபடத்தில் கீழக்கரை சிவப்பு அபாய மண்டலம் காட்டப்படும்.",
+      "டெமோ: கூகுள் மேப்ஸ் மூலம் பாதுகாப்பு மையத்திற்கு வழிகாட்டுதல் இயங்கும்."
+    ],
+    "source_url": "https://ramanathapuram.nic.in/disaster-management/",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "ALT-CYCLONE-NGP-2026",
+    "district": "Nagapattinam",
+    "title_en": "Cyclone Storm Surge & Heavy Wind Warning — Coastal Nagapattinam",
+    "title_ta": "புயல் மற்றும் கடல் அலை சீற்ற எச்சரிக்கை — நாகப்பட்டினம் கடலோரப் பகுதிகள்",
+    "severity": "critical",
+    "category": "cyclone",
+    "is_simulation": false,
+    "description_en": "Official Cyclone Alert issued by India Meteorological Department (IMD) and Nagapattinam District Emergency Operation Centre (DEOC). Gusty winds up to 80 km/h and high sea waves up to 4.0m expected along Vedaranyam, Kodiakkarai, and Nagapattinam coastline. All fishing operations are suspended immediately.",
+    "description_ta": "இந்திய வானிலை மையம் (IMD) மற்றும் நாகப்பட்டினம் மாவட்ட அவசர கட்டுப்பாட்டு மையம் (DEOC 1077) வெளியிட்டுள்ள தீவிர புயல் எச்சரிக்கை. வேதாரண்யம், கோடியக்கரை, கீச்சான்குப்பம் கடற்கரைகளில் மணிக்கு 80 கி.மீ வேகத்தில் பலத்த காற்று மற்றும் 4 மீட்டர் உயரத்திற்கு கடல் அலைகள் எழக்கூடும். அனைத்து மீன்பிடி படகுகளும் உடனடியாக கரை திரும்ப உத்தரவிடப்பட்டுள்ளது.",
+    "issuing_authority_en": "India Meteorological Dept (IMD) & Nagapattinam District Administration",
+    "issuing_authority_ta": "இந்திய வானிலை மையம் (IMD) & நாகப்பட்டினம் மாவட்ட நிர்வாகம் (DEOC 1077)",
+    "issued_at": "2026-10-23T06:00:00+05:30",
+    "expires_at": "2026-10-25T18:00:00+05:30",
+    "is_active": true,
+    "affected_taluks": [
+      "Nagapattinam",
+      "Vedaranyam",
+      "Kilvelur"
+    ],
+    "affected_zone": {
+      "center_lat": 10.55,
+      "center_lng": 79.85,
+      "radius_km": 30.0
+    },
+    "emergency_contact_numbers": [
+      "1077 (Nagapattinam DEOC)",
+      "1093 (Marine Police)",
+      "04365-251992",
+      "112 (Police Emergency)"
+    ],
+    "instructions_en": "1. Coastal residents must move to nearest Multipurpose Cyclone Shelters.\n2. Fishermen must moor boats securely at safe landing jetties.\n3. Keep power banks charged and food rations in dry plastic containers.\n4. Call 24x7 DEOC toll-free at 1077 for emergency evacuation assistance.",
+    "instructions_ta": "1. கடலோர மக்கள் தாழ்வான பகுதியில் இருந்து உடனே அருகில் உள்ள பல்நோக்கு புயல் பாதுகாப்பு மையங்களுக்குச் செல்லவும்.\n2. மீனவர்கள் தங்கள் படகுகளை பாதுகாப்பான இடங்களில் கட்டி வைக்கவும்.\n3. மொபைல் போன் மற்றும் டார்ச் லைட்களை முழுமையாக சார்ஜ் செய்து வைக்கவும்.\n4. அவசர உதவிக்கு 1077 என்ற கட்டணமில்லா எண்ணை 24 மணி நேரமும் தொடர்பு கொள்ளலாம்.",
+    "dos_and_donts_en": [
+      "DO: Move to officially designated MPCS shelters in Kodiakkarai, Velankanni, or Keechankuppam.",
+      "DO: Follow instructions from Revenue and Police teams on field.",
+      "DON'T: Visit Nagapattinam or Velankanni beaches to watch sea surges.",
+      "DON'T: Touch snapped electric cables or walk through flooded sea water."
+    ],
+    "dos_and_donts_ta": [
+      "செய்ய வேண்டியவை: கோடியக்கரை, வேளாங்கண்ணி அல்லது கீச்சான்குப்பம் புயல் பாதுகாப்பு மையங்களுக்கு உடனடியாக செல்லவும்.",
+      "செய்ய வேண்டியவை: வருவாய்த்துறை மற்றும் கடலோர காவல் படையின் வழிகாட்டுதலைப் பின்பற்றவும்.",
+      "செய்யக் கூடாதவை: கடல் சீற்றத்தைப் பார்க்க நாகப்பட்டினம் அல்லது வேளாங்கண்ணி கடற்கரைக்குச் செல்லக் கூடாது.",
+      "செய்யக் கூடாதவை: அறுந்து கிடக்கும் மின்கம்பிகளைத் தொடவோ அல்லது தேங்கிய கடல்நீரில் நடக்கவோ கூடாது."
+    ]
+  },
+  {
+    "id": "DEMO-NAGAPATTINAM-STORM-2026",
+    "district": "Nagapattinam",
+    "title_en": "[DEMO TEST] Simulated Cyclone & Sea Surge Warning for Vedaranyam / Keechankuppam",
+    "title_ta": "[DEMO TEST] நாகப்பட்டினம் மாதிரி புயல் & கடல் சீற்ற எச்சரிக்கை (வேதாரண்யம்/கீச்சான்குப்பம்)",
+    "severity": "critical",
+    "category": "cyclone",
+    "is_simulation": true,
+    "description_en": "[SIMULATION DRILL] High storm surge warning simulated for low-lying coastal areas near Vedaranyam and Keechankuppam. This is an official drill alert designed for mobile navigation and shelter routing verification.",
+    "description_ta": "[மாதிரி பயிற்சி] வேதாரண்யம் மற்றும் கீச்சான்குப்பம் கடலோரப் பகுதிகளுக்கான மாதிரி புயல் மற்றும் கடல் சீற்ற எச்சரிக்கை. மொபைல் செயலியின் பாதுகாப்பான தங்குமிட வழிகாட்டுதலை சரிபார்க்கும் பயிற்சி மட்டுமே.",
+    "issuing_authority_en": "District Disaster Management Authority (DDMA), Nagapattinam [DRILL]",
+    "issuing_authority_ta": "மாவட்ட பேரிடர் மேலாண்மை ஆணையம், நாகப்பட்டினம் [மாதிரி பயிற்சி]",
+    "issued_at": "2026-10-23T08:00:00+05:30",
+    "expires_at": "2026-10-26T23:59:59+05:30",
+    "is_active": true,
+    "affected_taluks": [
+      "Vedaranyam",
+      "Nagapattinam"
+    ],
+    "affected_zone": {
+      "center_lat": 10.3758,
+      "center_lng": 79.8547,
+      "radius_km": 15.0
+    },
+    "emergency_contact_numbers": [
+      "1077 (Nagapattinam DEOC)",
+      "1093 (Marine Police)",
+      "04369-250024 (Vedaranyam Taluk)",
+      "112"
+    ],
+    "instructions_en": "1. Drill procedure: Evacuate immediately to Kodiakkarai MPCS or Vedaranyam Town Cyclone Shelter.\n2. Follow the marked green route on the app's Safe Navigation Map.\n3. Call DEOC 1077 for emergency assistance.",
+    "instructions_ta": "1. மாதிரி நடவடிக்கை: உடனடியாக கோடியக்கரை புயல் பாதுகாப்பு மையம் அல்லது வேதாரண்யம் நகர் மையத்திற்குச் செல்லவும்.\n2. செயலியில் காட்டப்படும் பச்சை நிற பாதுகாப்பு பாதையைப் பின்பற்றவும்.\n3. அவசர உதவிக்கு 1077 என்ற கட்டணமில்லா எண்ணை அழைக்கவும்.",
+    "dos_and_donts_en": [
+      "DO: Follow turn-by-turn navigation on the map to reach the nearest shelter safely.",
+      "DO: Keep emergency phone numbers saved.",
+      "DON'T: Panic — this is a controlled simulation drill."
+    ],
+    "dos_and_donts_ta": [
+      "செய்ய வேண்டியவை: வரைபடத்தில் காட்டப்படும் வழிகாட்டுதலைப் பின்பற்றி அருகிலுள்ள மையத்தை அடையவும்.",
+      "செய்ய வேண்டியவை: அவசர எண்களை சேமித்து வைக்கவும்.",
+      "செய்யக் கூடாதவை: அச்சப்பட வேண்டாம் — இது ஒரு பயிற்சி சோதனை மட்டுமே."
+    ]
+  }
+]

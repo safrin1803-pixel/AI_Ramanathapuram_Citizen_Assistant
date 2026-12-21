@@ -1,0 +1,450 @@
+[
+  {
+    "id": "SHELTER-KILAKARAI-01",
+    "name_en": "Kilakarai Multipurpose Cyclone Shelter (MPCS)",
+    "name_ta": "கீழக்கரை பல்நோக்கு புயல் பாதுகாப்பு மையம்",
+    "taluk": "Kilakarai",
+    "address_en": "Near New Bus Stand & East Coast Road, Kilakarai, Ramanathapuram - 623517",
+    "address_ta": "புதிய பேருந்து நிலையம் மற்றும் கிழக்கு கடற்கரை சாலை அருகில், கீழக்கரை, ராமநாதபுரம் - 623517",
+    "latitude": 9.2312,
+    "longitude": 78.7845,
+    "capacity": 1500,
+    "contact_person": "Tahsildar / Relief Officer, Kilakarai",
+    "contact_phone": "04567-230060",
+    "facilities_en": [
+      "Emergency Generator",
+      "Solar Water Purifier",
+      "First Aid Kit",
+      "Community Kitchen",
+      "Dedicated Women & Children Area"
+    ],
+    "facilities_ta": [
+      "அவசர ஜெனரேட்டர்",
+      "சூரிய சக்தி குடிநீர் சுத்திகரிப்பு",
+      "முதலுதவி வசதி",
+      "சமுதாய சமையலறை",
+      "பெண்கள் மற்றும் குழந்தைகளுக்கான பிரத்யேக பகுதி"
+    ],
+    "verified_source": "Tamil Nadu State Disaster Management Authority (TNSDMA) & CDRRP World Bank Project",
+    "last_verified": "2026-10-23",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "SHELTER-PAMBAN-02",
+    "name_en": "Pamban Coastal Cyclone Relief Center",
+    "name_ta": "பாம்பன் கடலோர புயல் நிவாரண மையம்",
+    "taluk": "Rameswaram",
+    "address_en": "Near Pamban Light House, Pamban Island, Ramanathapuram - 623521",
+    "address_ta": "பாம்பன் கலங்கரை விளக்கம் அருகில், பாம்பன் தீவு, ராமநாதபுரம் - 623521",
+    "latitude": 9.2789,
+    "longitude": 79.2134,
+    "capacity": 1200,
+    "contact_person": "Coastal Evacuation In-Charge, Pamban",
+    "contact_phone": "1077",
+    "facilities_en": [
+      "Diesel Generator",
+      "Overhead Drinking Water Tank",
+      "Helipad Access",
+      "Emergency Medical Post"
+    ],
+    "facilities_ta": [
+      "டீசல் ஜெனரேட்டர்",
+      "மேல்நிலை குடிநீர்த் தொட்டி",
+      "ஹெலிகாப்டர் தளம் வசதி",
+      "அவசர மருத்துவ முகாம்"
+    ],
+    "verified_source": "District Emergency Operation Centre (DEOC), Ramanathapuram",
+    "last_verified": "2026-10-23",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "SHELTER-MANDAPAM-03",
+    "name_en": "Mandapam High-Ground Evacuation Center",
+    "name_ta": "மண்டபம் மேட்டுப்பகுதி வெளியேற்ற மையம்",
+    "taluk": "Ramanathapuram",
+    "address_en": "Marine Camp Road, Mandapam Town, Ramanathapuram - 623518",
+    "address_ta": "கடல் முகாம் சாலை, மண்டபம் பேரூராட்சி, ராமநாதபுரம் - 623518",
+    "latitude": 9.278,
+    "longitude": 79.123,
+    "capacity": 1000,
+    "contact_person": "Revenue Inspector, Mandapam",
+    "contact_phone": "04567-220021",
+    "facilities_en": [
+      "Power Backup",
+      "Food Storage",
+      "First Aid Ward"
+    ],
+    "facilities_ta": [
+      "மின் காப்பு வசதி",
+      "உணவுப் பொருள் சேமிப்பு",
+      "முதலுதவி பிரிவு"
+    ],
+    "verified_source": "TNSDMA Cyclone Shelter Directory",
+    "last_verified": "2026-10-23",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "SHELTER-VALINOKKAM-04",
+    "name_en": "Valinokkam Coastal Cyclone Shelter",
+    "name_ta": "வாலினோக்கம் கடலோர புயல் பாதுகாப்பு மையம்",
+    "taluk": "Kadaladi",
+    "address_en": "Valinokkam Fishermen Harbor Road, Kadaladi Taluk, Ramanathapuram - 623528",
+    "address_ta": "வாலினோக்கம் துறைமுக சாலை, கடலாடி தாலுகா, ராமநாதபுரம் - 623528",
+    "latitude": 9.162,
+    "longitude": 78.651,
+    "capacity": 1200,
+    "contact_person": "Village Administrative Officer (VAO), Valinokkam",
+    "contact_phone": "1077",
+    "facilities_en": [
+      "Storm Siren",
+      "Solar Lighting",
+      "Water Supply",
+      "Satellite Phone"
+    ],
+    "facilities_ta": [
+      "புயல் எச்சரிக்கை சைரன்",
+      "சூரிய ஒளி விளக்குகள்",
+      "குடிநீர் வசதி",
+      "சாட்டிலைட் போன்"
+    ],
+    "verified_source": "TNSDMA District Disaster Management Plan",
+    "last_verified": "2026-10-23",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "SHELTER-RAMNAD-05",
+    "name_en": "Ramanathapuram Collectorate Central Emergency Shelter",
+    "name_ta": "ராமநாதபுரம் ஆட்சியர் அலுவலக மத்திய அவசர நிவாரண மையம்",
+    "taluk": "Ramanathapuram",
+    "address_en": "District Collectorate Complex, Ramanathapuram - 623503",
+    "address_ta": "மாவட்ட ஆட்சியர் அலுவலக வளாகம், ராமநாதபுரம் - 623503",
+    "latitude": 9.365,
+    "longitude": 78.835,
+    "capacity": 2500,
+    "contact_person": "District Revenue Officer (DRO) & DEOC 24x7",
+    "contact_phone": "1077",
+    "facilities_en": [
+      "24x7 DEOC Control Room",
+      "Full Emergency Hospital Connectivity",
+      "Ambulance Station",
+      "Central Food Logistics"
+    ],
+    "facilities_ta": [
+      "24x7 அவசர கட்டுப்பாட்டு அறை",
+      "முழு மருத்துவமனை இணைப்பு",
+      "ஆம்புலன்ஸ் நிலையம்",
+      "மத்திய உணவு விநியோகம்"
+    ],
+    "verified_source": "Ramanathapuram District Administration (ramanathapuram.nic.in)",
+    "last_verified": "2026-10-23",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "SHELTER-PARAMAKUDI-06",
+    "name_en": "Paramakudi Vaigai Flood Relief Shelter",
+    "name_ta": "பரமக்குடி வைகை வெள்ள நிவாரண மையம்",
+    "taluk": "Paramakudi",
+    "address_en": "Government Higher Secondary School Campus, Madurai Road, Paramakudi - 623707",
+    "address_ta": "அரசு மேல்நிலைப் பள்ளி வளாகம், மதுரை சாலை, பரமக்குடி - 623707",
+    "latitude": 9.543,
+    "longitude": 78.591,
+    "capacity": 1800,
+    "contact_person": "Sub-Collector / Tahsildar Paramakudi",
+    "contact_phone": "04564-222230",
+    "facilities_en": [
+      "Drinking Water",
+      "High-Ground Elevation",
+      "Medical Relief Camp",
+      "Bedding & Blankets"
+    ],
+    "facilities_ta": [
+      "குடிநீர் வசதி",
+      "மேடான வெள்ள அபாயமற்ற பகுதி",
+      "மருத்துவ நிவாரண முகாம்",
+      "பாய் மற்றும் போர்வைகள்"
+    ],
+    "verified_source": "Ramanathapuram District Revenue Administration",
+    "last_verified": "2026-10-23",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "SHELTER-THONDI-07",
+    "name_en": "Thondi Beach Cyclone Relief Center",
+    "name_ta": "தொண்டி கடற்கரை புயல் நிவாரண மையம்",
+    "taluk": "Thiruvadanai",
+    "address_en": "Beach Road, Thondi, Thiruvadanai Taluk, Ramanathapuram - 623409",
+    "address_ta": "கடற்கரை சாலை, தொண்டி, திருவாடானை தாலுகா, ராமநாதபுரம் - 623409",
+    "latitude": 9.742,
+    "longitude": 79.019,
+    "capacity": 1000,
+    "contact_person": "Tahsildar Thiruvadanai",
+    "contact_phone": "04561-255224",
+    "facilities_en": [
+      "Emergency Generator",
+      "Water Tanks",
+      "Community Kitchen"
+    ],
+    "facilities_ta": [
+      "அவசர ஜெனரேட்டர்",
+      "குடிநீர்த் தொட்டி",
+      "சமுதாய சமையலறை"
+    ],
+    "verified_source": "TNSDMA Coastal Disaster Management",
+    "last_verified": "2026-10-23",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "SHELTER-RAMESWARAM-08",
+    "name_en": "Rameswaram Town Community Cyclone Shelter",
+    "name_ta": "ராமேஸ்வரம் நகர சமுதாய புயல் பாதுகாப்பு மையம்",
+    "taluk": "Rameswaram",
+    "address_en": "Near Bus Stand, Railway Feeder Road, Rameswaram - 623526",
+    "address_ta": "பேருந்து நிலையம் அருகில், ரயில்வே பீடர் சாலை, ராமேஸ்வரம் - 623526",
+    "latitude": 9.287,
+    "longitude": 79.312,
+    "capacity": 1500,
+    "contact_person": "Municipal Commissioner / Tahsildar Rameswaram",
+    "contact_phone": "04573-221223",
+    "facilities_en": [
+      "Generator Backup",
+      "RO Drinking Water",
+      "Police Security Post",
+      "Medical Station"
+    ],
+    "facilities_ta": [
+      "ஜெனரேட்டர் பேக்கப்",
+      "சுத்திகரிக்கப்பட்ட குடிநீர்",
+      "காவல்துறை பாதுகாப்பு மையம்",
+      "மருத்துவப் பிரிவு"
+    ],
+    "verified_source": "District Administration Ramanathapuram & TNSDMA",
+    "last_verified": "2026-10-23",
+    "district": "Ramanathapuram"
+  },
+  {
+    "id": "SHELTER-KODIAKKARAI-01",
+    "name_en": "Kodiakkarai Multipurpose Cyclone Shelter (Point Calimere)",
+    "name_ta": "கோடியக்கரை பல்நோக்கு புயல் பாதுகாப்பு மையம் (பாயிண்ட் காலிமர்)",
+    "taluk": "Vedaranyam",
+    "district": "Nagapattinam",
+    "address_en": "Near Point Calimere Sanctuary & Coast, Kodiakkarai, Vedaranyam - 614807",
+    "address_ta": "கோடியக்கரை கடற்கரை மற்றும் சரணாலயம் அருகில், வேதாரண்யம் வட்டம் - 614807",
+    "latitude": 10.2985,
+    "longitude": 79.866,
+    "capacity": 1200,
+    "contact_person": "Tahsildar / Evacuation Relief Officer, Vedaranyam",
+    "contact_phone": "04369-250024",
+    "facilities_en": [
+      "High-Plinth RCC Structure",
+      "Diesel Generator Power Backup",
+      "Solar Desalination Water Unit",
+      "Community Kitchen",
+      "Dedicated Mother & Child Safety Room"
+    ],
+    "facilities_ta": [
+      "உயர்மட்ட ஆர்.சி.சி கட்டடம்",
+      "டீசல் ஜெனரேட்டர் மின்வசதி",
+      "சூரிய சக்தி குடிநீர் சுத்திகரிப்பு",
+      "சமுதாய சமையற்கூடம்",
+      "தாய் சேய் பிரத்யேக பாதுகாப்பு அறை"
+    ],
+    "verified_source": "Tamil Nadu State Disaster Management Authority (TNSDMA) & CDRRP World Bank Project",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "SHELTER-VELANKANNI-02",
+    "name_en": "Velankanni Coastal Multipurpose Cyclone Shelter",
+    "name_ta": "வேளாங்கண்ணி கடலோர பல்நோக்கு புயல் பாதுகாப்பு மையம்",
+    "taluk": "Nagapattinam",
+    "district": "Nagapattinam",
+    "address_en": "Near Velankanni Coastal Beach Road, Nagapattinam - 611111",
+    "address_ta": "வேளாங்கண்ணி கடற்கரை சாலை அருகில், நாகப்பட்டினம் - 611111",
+    "latitude": 10.6805,
+    "longitude": 79.851,
+    "capacity": 1500,
+    "contact_person": "Zonal Disaster Officer, Velankanni",
+    "contact_phone": "1077",
+    "facilities_en": [
+      "Heavy Duty Generator",
+      "Overhead Water Tank (20,000 L)",
+      "Emergency First Aid Station",
+      "Disabled-Friendly Ramps"
+    ],
+    "facilities_ta": [
+      "அதிதிறன் ஜெனரேட்டர்",
+      "மேல்நிலை குடிநீர்த் தொட்டி (20,000 லி)",
+      "அவசர முதலுதவி சிகிச்சை மையம்",
+      "மாற்றுத்திறனாளி சாய்தள பாதை"
+    ],
+    "verified_source": "District Emergency Operation Centre (DEOC), Nagapattinam",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "SHELTER-KEECHANKUPPAM-03",
+    "name_en": "Keechankuppam Tsunami Cyclone Shelter",
+    "name_ta": "கீச்சான்குப்பம் சுனாமி புயல் பாதுகாப்பு மையம்",
+    "taluk": "Nagapattinam",
+    "district": "Nagapattinam",
+    "address_en": "Keechankuppam Fishing Hamlet, Nagapattinam - 611001",
+    "address_ta": "கீச்சான்குப்பம் மீனவ கிராமம், நாகப்பட்டினம் - 611001",
+    "latitude": 10.751,
+    "longitude": 79.8465,
+    "capacity": 1200,
+    "contact_person": "Fisheries Inspector & Relief Lead, Nagapattinam",
+    "contact_phone": "04365-250130",
+    "facilities_en": [
+      "Tsunami-Engineered Reinforced Pillars",
+      "Emergency Inverter & Solar Lights",
+      "RO Drinking Water",
+      "Public Address Megaphone System"
+    ],
+    "facilities_ta": [
+      "சுனாமி எதிர்ப்பு வலுவூட்டப்பட்ட தூண்கள்",
+      "சோலார் மின்விளக்கு & இன்வெர்ட்டர்",
+      "ஆர்.ஓ குடிநீர் வசதி",
+      "ஒலிபெருக்கி எச்சரிக்கை அமைப்பு"
+    ],
+    "verified_source": "TNSDMA Disaster Resilient Coastal Infrastructure",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "SHELTER-ARUCOTTUTHURAI-04",
+    "name_en": "Arucottuthurai Coastal Multipurpose Cyclone Shelter",
+    "name_ta": "ஆற்காட்டுத்துறை கடலோர பல்நோக்கு புயல் பாதுகாப்பு மையம்",
+    "taluk": "Vedaranyam",
+    "district": "Nagapattinam",
+    "address_en": "Arucottuthurai Seashore Hamlet, Vedaranyam - 614810",
+    "address_ta": "ஆற்காட்டுத்துறை கடற்கரை கிராமம், வேதாரண்யம் - 614810",
+    "latitude": 10.352,
+    "longitude": 79.86,
+    "capacity": 1000,
+    "contact_person": "Coastal Safety Officer, Arucottuthurai",
+    "contact_phone": "1093",
+    "facilities_en": [
+      "Genset Power Backup",
+      "High-Volume Water Purifier",
+      "Community Cooking Station",
+      "Wireless VHF Radio Link to DEOC"
+    ],
+    "facilities_ta": [
+      "ஜெனரேட்டர் மின்வசதி",
+      "உயர் அழுத்த குடிநீர் வடிகட்டி",
+      "சமையல் கூடம்",
+      "மாவட்ட DEOC உடனான வயர்லெஸ் தொடர்பு"
+    ],
+    "verified_source": "Nagapattinam District Administration & TNSDMA",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "SHELTER-NAGORE-05",
+    "name_en": "Nagore Coastal Cyclone Relief Centre",
+    "name_ta": "நாகூர் கடலோர புயல் நிவாரண பாதுகாப்பு மையம்",
+    "taluk": "Nagapattinam",
+    "district": "Nagapattinam",
+    "address_en": "Near Nagore Coastal Road, Nagore, Nagapattinam - 611002",
+    "address_ta": "நாகூர் கடற்கரை சாலை அருகில், நாகூர் - 611002",
+    "latitude": 10.816,
+    "longitude": 79.843,
+    "capacity": 1000,
+    "contact_person": "Municipal Relief Officer, Nagore",
+    "contact_phone": "04365-250125",
+    "facilities_en": [
+      "Emergency Lighting",
+      "Drinking Water Supply",
+      "First Aid Center",
+      "Separate Sanitation for Women"
+    ],
+    "facilities_ta": [
+      "அவசர மின்விளக்கு",
+      "குடிநீர் விநியோகம்",
+      "முதலுதவி மையம்",
+      "பெண்களுக்கான தனி சுகாதார கழிப்பறை"
+    ],
+    "verified_source": "DEOC Nagapattinam",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "SHELTER-PUSHPAVANAM-06",
+    "name_en": "Pushpavanam Multipurpose Cyclone Shelter",
+    "name_ta": "புஷ்பவனம் பல்நோக்கு புயல் பாதுகாப்பு மையம்",
+    "taluk": "Vedaranyam",
+    "district": "Nagapattinam",
+    "address_en": "Pushpavanam Coastal Village, Vedaranyam - 614809",
+    "address_ta": "புஷ்பவனம் கடலோர கிராமம், வேதாரண்யம் - 614809",
+    "latitude": 10.421,
+    "longitude": 79.853,
+    "capacity": 1000,
+    "contact_person": "Village Evacuation Lead, Pushpavanam",
+    "contact_phone": "04369-250024",
+    "facilities_en": [
+      "Solar Hybrid Power",
+      "Overhead Water Tank",
+      "Emergency Medicines",
+      "Shelter Kitchen"
+    ],
+    "facilities_ta": [
+      "சூரிய மின் உற்பத்தி அமைப்பு",
+      "மேல்நிலை நீர்த்தேக்க தொட்டி",
+      "அவசர மருந்துகள்",
+      "முகாம் சமையலறை"
+    ],
+    "verified_source": "TNSDMA CDRRP",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "SHELTER-SERUTHUR-07",
+    "name_en": "Seruthur Fishermen Village Cyclone Shelter",
+    "name_ta": "செருதூர் மீனவ கிராம புயல் பாதுகாப்பு மையம்",
+    "taluk": "Kilvelur",
+    "district": "Nagapattinam",
+    "address_en": "Seruthur Coastal Hamlet, Kilvelur Taluk - 611112",
+    "address_ta": "செருதூர் கடற்கரை பகுதி, கீழ்வேளூர் வட்டம் - 611112",
+    "latitude": 10.641,
+    "longitude": 79.842,
+    "capacity": 800,
+    "contact_person": "Tahsildar, Kilvelur",
+    "contact_phone": "04366-276228",
+    "facilities_en": [
+      "Elevated Plinth RCC",
+      "Diesel Generator",
+      "Potable Water Tank",
+      "Emergency Battery Lamps"
+    ],
+    "facilities_ta": [
+      "உயர்த்தப்பட்ட ஆர்.சி.சி தளம்",
+      "டீசல் ஜெனரேட்டர்",
+      "குடிநீர்த் தொட்டி",
+      "அவசர பேட்டரி விளக்குகள்"
+    ],
+    "verified_source": "Nagapattinam District Administration",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "SHELTER-VEDARANYAM-08",
+    "name_en": "Vedaranyam Town Evacuation & Relief Shelter",
+    "name_ta": "வேதாரண்யம் நகர புயல் பாதுகாப்பு & மீட்பு மையம்",
+    "taluk": "Vedaranyam",
+    "district": "Nagapattinam",
+    "address_en": "Near Vedaranyam Bus Stand & Sannathi Street, Vedaranyam - 614810",
+    "address_ta": "வேதாரண்யம் பேருந்து நிலையம் அருகில், சன்னதி தெரு, வேதாரண்யம் - 614810",
+    "latitude": 10.378,
+    "longitude": 79.852,
+    "capacity": 1500,
+    "contact_person": "Tahsildar / Municipal Commissioner, Vedaranyam",
+    "contact_phone": "04369-250024",
+    "facilities_en": [
+      "High-Capacity Genset",
+      "Medical Aid Station with Doctor on Call",
+      "Community Kitchen",
+      "Dedicated Elder & Infant Care Area"
+    ],
+    "facilities_ta": [
+      "அதிதிறன் ஜெனரேட்டர்",
+      "மருத்துவர் வசதியுடன் கூடிய முதலுதவி நிலையம்",
+      "சமுதாய சமையற்கூடம்",
+      "முதியோர் மற்றும் குழந்தைகள் பிரத்யேக பகுதி"
+    ],
+    "verified_source": "District Emergency Operation Centre (DEOC), Nagapattinam",
+    "last_verified": "2026-10-23"
+  }
+]

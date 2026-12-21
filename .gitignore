@@ -1,0 +1,32 @@
+# Environment & Secrets (NEVER commit real keys!)
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Firebase / Cloud Credentials
+firebase-service-account*.json
+*service-account*.json
+*serviceAccount*.json
+frontend/android/app/google-services.json
+
+# Dependencies & Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+frontend/android/.gradle/
+frontend/android/app/build/
+
+# Local Runtime Databases & Logs
+*.db
+backend/data/alert_delivery_logs.json
+
+# Generated Android Assets & APKs (distribute via GitHub Releases)
+*.apk
+frontend/android/app/src/main/assets/public/
+frontend/android/app/src/main/assets/capacitor.config.json
+frontend/android/build/
+frontend/android/capacitor-cordova-android-plugins/build/

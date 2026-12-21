@@ -1,0 +1,12 @@
+{
+  "appId": "gov.tn.ramanathapuram.citizen",
+  "appName": "Mugavai 360",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

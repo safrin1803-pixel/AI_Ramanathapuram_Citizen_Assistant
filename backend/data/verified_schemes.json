@@ -1,0 +1,2728 @@
+[
+  {
+    "id": "TN_KMUT_001",
+    "slug": "kalaignar-magalir-urimai-thittam",
+    "official_name_en": "Kalaignar Magalir Urimai Thittam (KMUT)",
+    "name_ta": "கலைஞர் மகளிர் உரிமைத் திட்டம்",
+    "short_description_en": "Direct basic income assistance of ₹1,000 per month for women heads of eligible families in Tamil Nadu.",
+    "short_description_ta": "தமிழ்நாட்டில் தகுதிவாய்ந்த குடும்பத் தலைவிகளுக்கு மாதம் ₹1,000 அடிப்படை உரிமைத் தொகை வழங்கும் வரலாற்று சிறப்புமிக்க திட்டம்.",
+    "detailed_description_en": "Kalaignar Magalir Urimai Thittam is a flagship social security initiative launched by the Government of Tamil Nadu acknowledging the uncompensated lifetime domestic labor of women. It provides ₹1,000 every month directly to the beneficiary's Aadhaar-linked bank account via DBT. Families holding a valid Smart Family Card where annual income is below ₹2.50 lakh, electricity consumption is under 3,600 units/year, and wetland ownership is under 2.5 acres (or dryland under 5 acres) are eligible.",
+    "detailed_description_ta": "பெண்களின் அங்கீகரிக்கப்படாத உழைப்பை போற்றும் வகையில் தமிழ்நாடு அரசால் செயல்படுத்தப்படும் திட்டம். குடும்பத் தலைவிகளின் வங்கிக் கணக்கில் நேரடியாக மாதம் ₹1,000 வழங்கப்படுகிறது. ஆண்டு வருமானம் ₹2.5 லட்சத்திற்குள், ஆண்டு மின் பயன்பாடு 3,600 யூனிட்டிற்குள் மற்றும் 2.5 ஏக்கர் நன்செய் அல்லது 5 ஏக்கர் புன்செய் நிலம் வைத்துள்ள தகுதிவாய்ந்த குடும்பத் தலைவிகள் இத்திட்டத்தில் பயன்பெறலாம்.",
+    "category": "women_child",
+    "subcategory": "financial_assistance",
+    "department_id": "DEPT_SOCIAL_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Women heads of families aged 21 and above in Tamil Nadu",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 1000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "monthly",
+    "financial_benefit_desc_en": "₹1,000 per month credited directly to the woman head's bank account through Direct Benefit Transfer (DBT).",
+    "financial_benefit_desc_ta": "மாதந்தோறும் ₹1,000 பயனாளியின் வங்கிக் கணக்கிற்கு நேரடியாக வரவு வைக்கப்படும்.",
+    "non_financial_benefit_en": "Financial autonomy, financial inclusion with biometric micro-ATM cash withdrawal facilities at fair price shops.",
+    "non_financial_benefit_ta": "பெண்களுக்கான நிதி தற்சார்பு மற்றும் கிராமப்புற நியாயவிலைக் கடைகள் மூலமான வங்கிப் பணப்பரிவர்த்தனை வசதி.",
+    "application_method": "both",
+    "official_application_url": "https://kmut.tn.gov.in/",
+    "official_portal_url": "https://www.tnega.tn.gov.in/",
+    "application_fees": "Free / முற்றிலும் இலவசம்",
+    "source_name": "Tamil Nadu e-Governance Agency / Social Welfare Department",
+    "source_url": "https://www.tnega.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "gender",
+        "operator": "eq",
+        "value": "female",
+        "is_mandatory": true,
+        "description_en": "Applicant must be female (Head of the family on Smart Ration Card)",
+        "description_ta": "விண்ணப்பதாரர் பெண்ணாக (குடும்ப அட்டைப்படி குடும்பத் தலைவி) இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "min_age",
+        "operator": "gte",
+        "value": "21",
+        "is_mandatory": true,
+        "description_en": "Applicant must be at least 21 years of age",
+        "description_ta": "விண்ணப்பதாரருக்கு குறைந்தபட்சம் 21 வயது பூர்த்தியடைந்திருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "max_annual_income",
+        "operator": "lte",
+        "value": "250000",
+        "is_mandatory": true,
+        "description_en": "Annual family income must not exceed ₹2,50,000",
+        "description_ta": "குடும்பத்தின் ஆண்டு வருமானம் ₹2,50,000-க்குள் இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "is_women_head_of_family",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be designated as Woman Head of the Family",
+        "description_ta": "குடும்பத் தலைவியாகக் குறிப்பிடப்பட்டிருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Smart Family Card (Ration Card)",
+        "document_name_ta": "மின்னணு குடும்ப அட்டை (ரேஷன் கார்டு)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Civil Supplies & Consumer Protection Dept",
+        "issuing_authority_ta": "உணவுப்பொருள் வழங்கல் மற்றும் நுகர்வோர் பாதுகாப்புத் துறை",
+        "how_to_obtain_en": "Available via TNPDS portal or existing physical card",
+        "how_to_obtain_ta": "TNPDS இணையதளம் மூலமாகவோ அல்லது அசல் குடும்ப அட்டை மூலமாகவோ சமர்ப்பிக்கலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "இந்திய தனித்துவ அடையாள ஆணையம்",
+        "how_to_obtain_en": "Download from UIDAI portal or e-Sevai",
+        "how_to_obtain_ta": "UIDAI தளம் அல்லது இ-சேவை மூலம் பதிவிறக்கம் செய்யலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Bank Account Passbook (Aadhaar linked)",
+        "document_name_ta": "ஆதாருடன் இணைக்கப்பட்ட வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Nationalised / Scheduled Bank / Post Office",
+        "issuing_authority_ta": "அங்கீகரிக்கப்பட்ட வங்கி அல்லது தபால் நிலையம்",
+        "how_to_obtain_en": "Any active bank savings account with NPCI Aadhaar seeding",
+        "how_to_obtain_ta": "ஆதார் எண் இணைக்கப்பட்ட நேரடி சேமிப்பு கணக்கு",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Electricity Bill Consumer Number",
+        "document_name_ta": "மின் இணைப்பு நுகர்வோர் எண்",
+        "is_mandatory": true,
+        "issuing_authority_en": "TANGEDCO",
+        "issuing_authority_ta": "தமிழ்நாடு மின் உற்பத்தி மற்றும் பகிர்மானக் கழகம்",
+        "how_to_obtain_en": "Check your electricity bill receipt or meter card",
+        "how_to_obtain_ta": "மின் ரசீது அல்லது மீட்டர் அட்டையில் உள்ள இணைப்பு எண்",
+        "digital_availability": "online"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Check Smart Card Details",
+        "title_ta": "குடும்ப அட்டை விவரங்களை சரிபார்க்கவும்",
+        "description_en": "Verify that your name is registered as the woman head of family on the TNPDS Smart Ration Card.",
+        "description_ta": "TNPDS குடும்ப அட்டையில் உங்கள் பெயர் குடும்பத் தலைவியாக உள்ளதா என்பதை உறுதி செய்யவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Aadhaar Bank Seeding",
+        "title_ta": "வங்கி கணக்கில் ஆதார் இணைப்பை உறுதி செய்யவும்",
+        "description_en": "Ensure your bank savings account is seeded with Aadhaar and NPCI mapper for Direct Benefit Transfer.",
+        "description_ta": "வங்கி சேமிப்புக் கணக்கில் ஆதார் மற்றும் NPCI மேப்பிங் சரியாக செய்யப்பட்டுள்ளதை உறுதி செய்யவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Submit Application or Appeal at e-Sevai / Revenue Camp",
+        "title_ta": "இ-சேவை மையம் அல்லது தாலுகா முகாமில் விண்ணப்பிக்கவும்",
+        "description_en": "Submit your application or appeal form along with biometric verification at the designated e-Sevai or Taluk revenue center.",
+        "description_ta": "வட்டாட்சியர் அலுவலகம் அல்லது இ-சேவை மையத்தில் விரல்ரேகை சரிபார்ப்புடன் விண்ணப்பத்தை சமர்ப்பிக்கவும்."
+      },
+      {
+        "step_number": 4,
+        "title_en": "SMS Notification & Monthly Credit",
+        "title_ta": "எஸ்.எம்.எஸ் தகவல் & மாதாந்திர வரவு",
+        "description_en": "Receive SMS confirmation on approval and ₹1,000 credited to your account on the 15th of every month.",
+        "description_ta": "விண்ணப்ப ஏற்பு எஸ்.எம்.எஸ் வந்தவுடன் ஒவ்வொரு மாதமும் 15-ஆம் தேதி ₹1,000 வங்கிக் கணக்கில் வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_PUDHUMAI_PENN_002",
+    "slug": "pudhumai-penn-higher-education-scheme",
+    "official_name_en": "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme (Pudhumai Penn)",
+    "name_ta": "மூவலூர் ராமாமிர்தம் அம்மையார் புதுமைப் பெண் திட்டம்",
+    "short_description_en": "Financial assistance of ₹1,000 per month for female students who studied classes 6 to 12 in Tamil Nadu government schools.",
+    "short_description_ta": "அரசுப் பள்ளிகளில் 6 முதல் 12-ஆம் வகுப்பு வரை பயின்று உயர்கல்வி பயிலும் மாணவிகளுக்கு மாதம் ₹1,000 உதவித்தொகை.",
+    "detailed_description_en": "Under this progressive scheme, girl students who studied continuously from Classes 6 to 12 in Tamil Nadu Government schools receive ₹1,000 per month directly into their bank accounts until they complete their undergraduate degree, diploma, ITI, or professional course. The objective is to prevent child marriages and dramatically boost female gross enrolment ratio (GER) in higher education.",
+    "detailed_description_ta": "தமிழக அரசுப் பள்ளிகளில் 6 முதல் 12-ஆம் வகுப்பு வரை படித்து உயர்கல்வி (பட்டப்படிப்பு, பட்டயப்படிப்பு, ஐ.டி.ஐ) பயிலும் மாணவிகளுக்கு அவர்களின் படிப்பு முடியும் வரை மாதம் ₹1,000 வங்கிக் கணக்கில் நேரடியாக வழங்கப்படுகிறது. பெண் கல்வி மற்றும் பெண்களின் திருமண வயதை உயர்த்துவதே இதன் முதன்மை நோக்கம்.",
+    "category": "education",
+    "subcategory": "scholarship",
+    "department_id": "DEPT_SOCIAL_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Female students pursuing higher education who attended TN Govt schools from Classes 6 to 12",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 1000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "monthly",
+    "financial_benefit_desc_en": "₹1,000 per month deposited throughout the normal duration of the degree/diploma program.",
+    "financial_benefit_desc_ta": "பட்டப்படிப்பு அல்லது பட்டயப்படிப்பு முடியும் வரை மாதம் ₹1,000 நேரடியாக வங்கிக் கணக்கில் செலுத்தப்படும்.",
+    "non_financial_benefit_en": "Mentorship, career guidance support, and encouragement for STEM & professional education.",
+    "non_financial_benefit_ta": "உயர்கல்வி தொடர ஊக்குவிப்பு மற்றும் வேலைவாய்ப்பு வழிகாட்டுதல்.",
+    "application_method": "online",
+    "official_application_url": "https://www.pudhumaipenn.tn.gov.in/",
+    "official_portal_url": "https://www.myscheme.gov.in/schemes/mrahass",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Social Welfare & Women Empowerment Department, Tamil Nadu",
+    "source_url": "https://www.myscheme.gov.in/schemes/mrahass",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "gender",
+        "operator": "eq",
+        "value": "female",
+        "is_mandatory": true,
+        "description_en": "Applicant must be a female student",
+        "description_ta": "விண்ணப்பதாரர் மாணவியாக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "is_student",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be currently enrolled in an accredited higher education institution",
+        "description_ta": "தற்போது அங்கீகரிக்கப்பட்ட உயர்கல்வி நிறுவனத்தில் பயில்பவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "min_age",
+        "operator": "gte",
+        "value": "17",
+        "is_mandatory": true,
+        "description_en": "Must be at least 17 years old",
+        "description_ta": "குறைந்தபட்சம் 17 வயது பூர்த்தியடைந்திருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "School Study Certificate (Classes 6 to 12 in Govt School / EMIS ID)",
+        "document_name_ta": "அரசுப் பள்ளியில் 6 முதல் 12 வரை பயின்றதற்கான சான்றிதழ் / EMIS எண்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Headmaster of respective Govt High / Higher Secondary School",
+        "issuing_authority_ta": "சம்பந்தப்பட்ட அரசுப் பள்ளி தலைமை ஆசிரியர்",
+        "how_to_obtain_en": "Obtained from school headmaster or verified automatically via EMIS portal",
+        "how_to_obtain_ta": "பள்ளி தலைமை ஆசிரியரிடமிருந்தோ அல்லது EMIS தளம் மூலமாகவோ பெறலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "College Bonafide Certificate / Admission Card",
+        "document_name_ta": "கல்லூரி சேர்க்கை அட்டை / போனாஃபைடு சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "College Principal / Registrar",
+        "issuing_authority_ta": "கல்லூரி முதல்வர் / பதிவாளர்",
+        "how_to_obtain_en": "College nodal officer submits directly via portal",
+        "how_to_obtain_ta": "கல்லூரி திட்ட அலுவலர் மூலம் சமர்ப்பிக்கப்படும்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Aadhaar card copy",
+        "how_to_obtain_ta": "ஆதார் அட்டை நகல்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Student Bank Account Passbook",
+        "document_name_ta": "மாணவியின் சேமிப்பு வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank / Post Office",
+        "issuing_authority_ta": "வங்கி / தபால் நிலையம்",
+        "how_to_obtain_en": "Individual bank account in the student's name",
+        "how_to_obtain_ta": "மாணவியின் பெயரிலான வங்கிக் கணக்கு",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Apply through College Nodal Officer",
+        "title_ta": "கல்லூரி திட்ட அலுவலர் மூலம் விண்ணப்பிக்கவும்",
+        "description_en": "College nodal officers identify eligible students and upload EMIS details on the Pudhumai Penn portal.",
+        "description_ta": "கல்லூரி ஒருங்கிணைப்பாளர் மாணவியின் EMIS மற்றும் கல்வி விவரங்களை புதுமைப் பெண் தளத்தில் பதிவேற்றம் செய்வார்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "EMIS School Verification",
+        "title_ta": "பள்ளிக் கல்வித்துறை EMIS சரிபார்ப்பு",
+        "description_en": "Department of School Education cross-verifies government school attendance from Class 6 to 12.",
+        "description_ta": "6 முதல் 12 வரை அரசுப் பள்ளியில் படித்த விவரம் கல்வித்துறையால் சரிபார்க்கப்படும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Direct DBT Approval",
+        "title_ta": "நேரடி வங்கி பரிமாற்ற ஒப்புதல்",
+        "description_en": "Once approved by the Social Welfare Department, monthly allowance of ₹1,000 starts without interruption.",
+        "description_ta": "சமூக நலத்துறை ஒப்புதல் அளித்தவுடன் மாதம் ₹1,000 உதவித்தொகை நேரடியாக வங்கிக்கு வந்து சேரும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_TAMIL_PUDHALVAN_003",
+    "slug": "tamil-pudhalvan-scheme",
+    "official_name_en": "Tamil Pudhalvan Scheme",
+    "name_ta": "தமிழ்ப் புதல்வன் திட்டம்",
+    "short_description_en": "Monthly financial assistance of ₹1,000 for male students from Tamil Nadu government schools pursuing higher education.",
+    "short_description_ta": "அரசுப் பள்ளிகளில் 6 முதல் 12-ஆம் வகுப்பு வரை பயின்று உயர்கல்வி பயிலும் மாணவர்களுக்கு மாதம் ₹1,000 உதவித்தொகை.",
+    "detailed_description_en": "Tamil Pudhalvan Scheme provides ₹1,000 per month to male students who studied in Government schools from Classes 6 to 12 and enrolled in undergraduate, diploma, or ITI programs. The financial aid helps students purchase books, technical equipment, and meet educational expenses, lowering dropout rates among young boys.",
+    "detailed_description_ta": "தமிழக அரசுப் பள்ளிகளில் 6 முதல் 12 வரை படித்து உயர்கல்வி பயிலும் ஏழை மாணவர்களுக்கு மாதம் ₹1,000 வழங்கும் திட்டம். புத்தகங்கள், கணினி பயிற்சிகள் மற்றும் கல்விச் செலவுகளை சமாளிக்க இத்திட்டம் பெரிதும் உதவுகிறது.",
+    "category": "education",
+    "subcategory": "scholarship",
+    "department_id": "DEPT_SOCIAL_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Male students in higher education who attended TN Govt schools from Classes 6 to 12",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 1000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "monthly",
+    "financial_benefit_desc_en": "₹1,000 per month credited to the student's bank account during their period of higher study.",
+    "financial_benefit_desc_ta": "உயர்கல்வி பயிலும் காலம் வரை மாதந்தோறும் ₹1,000 வங்கிக் கணக்கில் வரவு வைக்கப்படும்.",
+    "non_financial_benefit_en": "Assistance for books, stationary, travel, and skill development.",
+    "non_financial_benefit_ta": "புத்தகங்கள், கல்வி உபகரணங்கள் வாங்குவதற்கான நேரடி நிதியுதவி.",
+    "application_method": "online",
+    "official_application_url": "https://tamilpudhalvan.tn.gov.in/",
+    "official_portal_url": "https://www.myscheme.gov.in/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Social Welfare & Women Empowerment Department, Tamil Nadu",
+    "source_url": "https://tamilpudhalvan.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "gender",
+        "operator": "eq",
+        "value": "male",
+        "is_mandatory": true,
+        "description_en": "Applicant must be a male student",
+        "description_ta": "விண்ணப்பதாரர் மாணவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "is_student",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be currently enrolled in an accredited higher education institution",
+        "description_ta": "அங்கீகரிக்கப்பட்ட கல்லூரியில் பயில்பவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "min_age",
+        "operator": "gte",
+        "value": "17",
+        "is_mandatory": true,
+        "description_en": "Must be at least 17 years old",
+        "description_ta": "குறைந்தபட்சம் 17 வயது பூர்த்தியடைந்திருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "School Study Certificate (Classes 6-12 Govt School) / EMIS ID",
+        "document_name_ta": "6-12 அரசுப் பள்ளி படிப்புச் சான்றிதழ் / EMIS எண்",
+        "is_mandatory": true,
+        "issuing_authority_en": "School Headmaster",
+        "issuing_authority_ta": "பள்ளி தலைமை ஆசிரியர்",
+        "how_to_obtain_en": "Verified through EMIS database",
+        "how_to_obtain_ta": "EMIS தளம் மூலம் சரிபார்க்கப்படுகிறது",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "College ID and Admission Confirmation",
+        "document_name_ta": "கல்லூரி அடையாள அட்டை மற்றும் சேர்க்கை ஆவணம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "College Authority",
+        "issuing_authority_ta": "கல்லூரி நிர்வாகம்",
+        "how_to_obtain_en": "Submitted via college nodal officer",
+        "how_to_obtain_ta": "கல்லூரி ஒருங்கிணைப்பாளர் சமர்ப்பிப்பார்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Aadhaar card copy",
+        "how_to_obtain_ta": "ஆதார் நகல்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Student's Bank Account Details",
+        "document_name_ta": "மாணவரின் வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank / Post Office",
+        "issuing_authority_ta": "வங்கி / தபால் நிலையம்",
+        "how_to_obtain_en": "Bank account in student's own name linked to Aadhaar",
+        "how_to_obtain_ta": "ஆதாருடன் இணைக்கப்பட்ட மாணவரின் சேமிப்புக் கணக்கு",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Verification by College Nodal Officer",
+        "title_ta": "கல்லூரி அலுவலர் சரிபார்ப்பு",
+        "description_en": "Register through college desk on the Tamil Pudhalvan portal.",
+        "description_ta": "கல்லூரி ஒருங்கிணைப்பாளர் மூலம் இணையதளத்தில் பதிவு செய்யவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Aadhaar & Bank Account Linkage Verification",
+        "title_ta": "ஆதார் மற்றும் வங்கி கணக்கு சரிபார்ப்பு",
+        "description_en": "Bank details verified via PFMS / NPCI gateway.",
+        "description_ta": "வங்கி கணக்கு விவரங்கள் சரிபார்க்கப்படும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Monthly Fund Disbursement",
+        "title_ta": "மாதாந்திர நிதி வழங்கல்",
+        "description_en": "Direct DBT transfer of ₹1,000 starts on approval.",
+        "description_ta": "ஒப்புதலுக்குப் பின் மாதம் ₹1,000 வங்கி கணக்கில் வந்து சேரும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_FISH_BAN_004",
+    "slug": "fishermen-fishing-ban-relief-assistance",
+    "official_name_en": "Tamil Nadu Marine Fishermen Fishing Ban Relief Assistance",
+    "name_ta": "மீன்பிடி தடைக்கால நிவாரண உதவித் திட்டம்",
+    "short_description_en": "Financial sustenance grant of ₹8,000 per family during the 61-day annual marine fishing ban period.",
+    "short_description_ta": "ஆண்டுதோறும் 61 நாட்கள் அமலில் இருக்கும் கடல் மீன்பிடி தடைக்காலத்தில் மீனவர் குடும்பங்களுக்கு ₹8,000 நிவாரண உதவி.",
+    "detailed_description_en": "To conserve marine fishery resources during the breeding season, the Government enforces a 61-day fishing ban along the East Coast (April 15 to June 14) and West Coast. In Ramanathapuram district, which has the longest coastline in Tamil Nadu (237 km), registered marine fisherman families in Rameswaram, Pamban, Mandapam, Kilakarai, and Thondi are provided ₹8,000 as direct relief to sustain their livelihoods during the ban.",
+    "detailed_description_ta": "மீன் இனப்பெருக்கத்தை பாதுகாக்கும் நோக்கில் கிழக்குக் கடற்கரைப் பகுதியில் ஏப்ரல் 15 முதல் ஜூன் 14 வரை 61 நாட்கள் மீன்பிடிக்க தடை விதிக்கப்படுகிறது. தமிழகத்திலேயே மிக நீண்ட 237 கி.மீ கடற்கரையைக் கொண்ட ராமநாதபுரம் மாவட்ட மீனவ குடும்பங்களின் வாழ்வாதாரத்தை காக்க குடும்பத்திற்கு ₹8,000 தடைக்கால நிவாரணம் வழங்கப்படுகிறது.",
+    "category": "fisheries",
+    "subcategory": "relief_assistance",
+    "department_id": "DEPT_FISH_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Registered marine fisherman families in coastal Ramanathapuram",
+    "geographic_scope": "Ramanathapuram & Coastal Tamil Nadu",
+    "financial_benefit_amount": 8000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "annual",
+    "financial_benefit_desc_en": "₹8,000 per eligible marine fishing family credited via DBT during the ban period.",
+    "financial_benefit_desc_ta": "தடைக்காலத்தில் குடும்பத்திற்கு ₹8,000 ஒரே தவணையாக வங்கிக் கணக்கில் நேரடியாக வரவு வைக்கப்படும்.",
+    "non_financial_benefit_en": "Preservation of marine biodiversity and sustainable fish breeding.",
+    "non_financial_benefit_ta": "கடல்வளப் பாதுகாப்பு மற்றும் நிலையான மீன் பெருக்கம்.",
+    "application_method": "both",
+    "official_application_url": "https://www.fisheries.tn.gov.in/",
+    "official_portal_url": "https://ramanathapuram.nic.in/department/department-of-fisheries-and-fishermen-welfare/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Department of Fisheries and Fishermen Welfare, Ramanathapuram",
+    "source_url": "https://ramanathapuram.nic.in/department/department-of-fisheries-and-fishermen-welfare/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "occupation",
+        "operator": "eq",
+        "value": "fisherman",
+        "is_mandatory": true,
+        "description_en": "Must be an active fisherman or allied marine fishery worker",
+        "description_ta": "தொழில்முறை கடல் மீனவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "is_marine_fisherman",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be engaged in marine fishing along Ramanathapuram coast",
+        "description_ta": "ராமநாதபுரம் கடலோரப் பகுதியில் கடல் மீன்பிடிப்பில் ஈடுபடுபவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "has_biometric_id",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must possess a valid Marine Fisheries Biometric Identity Card",
+        "description_ta": "கடல் மீனவர் பயோமெட்ரிக் அடையாள அட்டை வைத்திருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Marine Fisheries Biometric Identity Card",
+        "document_name_ta": "கடல் மீனவர் பயோமெட்ரிக் அடையாள அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "Department of Fisheries / CSG",
+        "issuing_authority_ta": "மீன்வளத்துறை / கடலோர பாதுகாப்புக் குழுமம்",
+        "how_to_obtain_en": "Issued by Assistant Director of Fisheries Office (Ramanathapuram / Rameswaram / Mandapam)",
+        "how_to_obtain_ta": "மீன்வளத்துறை உதவி இயக்குநர் அலுவலகத்தில் பெற்ற அட்டை",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Fishermen Co-operative Society Membership Card",
+        "document_name_ta": "மீனவர் கூட்டுறவு சங்க உறுப்பினர் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "Primary Fishermen Co-operative Society (FCS)",
+        "issuing_authority_ta": "தொடக்க மீனவர் கூட்டுறவு சங்கம்",
+        "how_to_obtain_en": "Active membership in local coastal village FCS",
+        "how_to_obtain_ta": "உள்ளூர் மீனவர் கூட்டுறவு சங்க உறுப்பினர் சான்று",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Copy of Aadhaar card",
+        "how_to_obtain_ta": "ஆதார் அட்டை நகல்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Bank Passbook with IFSC",
+        "document_name_ta": "வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Commercial / Co-operative Bank",
+        "issuing_authority_ta": "வணிக அல்லது கூட்டுறவு வங்கி",
+        "how_to_obtain_en": "Active bank account for DBT",
+        "how_to_obtain_ta": "நேரடி பணப்பரிவர்த்தனைக்கான சேமிப்பு கணக்கு",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Annual Beneficiary Enrolment at FCS",
+        "title_ta": "மீனவர் கூட்டுறவு சங்கத்தில் பதிவு",
+        "description_en": "Submit renewal and bio-metric verification at the local Primary Fishermen Co-operative Society before March 31.",
+        "description_ta": "மார்ச் 31-க்குள் உள்ளூர் மீனவர் கூட்டுறவு சங்கத்தில் புதுப்பித்து கைரேகை சரிபார்ப்பை முடிக்கவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Verification by Fisheries Inspector",
+        "title_ta": "மீன்வள ஆய்வாளர் கள சரிபார்ப்பு",
+        "description_en": "Sub-inspector of Fisheries verifies the active fishing status and biometric credentials.",
+        "description_ta": "மீன்வளத்துறை கள ஆய்வாளர் மீனவர் நிலையை உறுதி செய்வார்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Direct DBT Credit into Bank Account",
+        "title_ta": "நேரடி வங்கி பரிமாற்றம்",
+        "description_en": "₹8,000 transferred directly to the fisherman's bank account in April/May.",
+        "description_ta": "ஏப்ரல்/மே மாதத்தில் உதவித்தொகை ₹8,000 வங்கி கணக்கிற்கு நேரடியாக வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "TN_FISH_LEAN_005",
+    "slug": "fishermen-special-lean-period-relief",
+    "official_name_en": "Special Lean Period Relief Assistance Scheme for Marine Fishermen",
+    "name_ta": "மீன்பிடி குறைவுகால சிறப்பு நிவாரணத் திட்டம்",
+    "short_description_en": "Direct relief of ₹6,000 per family during the cyclonic and rough-weather lean season in Tamil Nadu.",
+    "short_description_ta": "புயல் மற்றும் சீரற்ற வானிலையால் மீன்பிடிக்க இயலாத குறைவுகாலத்தில் குடும்பத்திற்கு ₹6,000 நிவாரண உதவி.",
+    "detailed_description_en": "Marine fishermen in Ramanathapuram face heavy lean periods during rough sea weather, north-east monsoon swells, and cyclonic depressions in the Gulf of Mannar and Palk Strait. Under this scheme, ₹6,000 is credited in equal monthly installments or lump sum to protect coastal families from starvation and predatory non-institutional debts.",
+    "detailed_description_ta": "மன்னார் வளைகுடா மற்றும் பாக் ஜலசந்தி பகுதிகளில் வடகிழக்கு பருவமழை மற்றும் கடல் கொந்தளிப்பு காலங்களில் கடலுக்கு செல்ல முடியாத போது மீனவ குடும்பங்களுக்கு ₹6,000 நிவாரணம் வழங்கப்படுகிறது.",
+    "category": "fisheries",
+    "subcategory": "relief_assistance",
+    "department_id": "DEPT_FISH_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Active marine fishermen & allied workers in Ramanathapuram coastal belt",
+    "geographic_scope": "Ramanathapuram & Coastal Tamil Nadu",
+    "financial_benefit_amount": 6000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "annual",
+    "financial_benefit_desc_en": "₹6,000 relief assistance per eligible family.",
+    "financial_benefit_desc_ta": "குடும்பத்திற்கு ₹6,000 சிறப்பு நிவாரணத் தொகை.",
+    "non_financial_benefit_en": "Protection against usurious private moneylenders during non-fishing months.",
+    "non_financial_benefit_ta": "மீன்பிடிக்க இயலாத நாட்களில் கடன் சுமையிலிருந்து பாதுகாப்பு.",
+    "application_method": "offline",
+    "official_application_url": "https://www.fisheries.tn.gov.in/",
+    "official_portal_url": "https://ramanathapuram.nic.in/department/department-of-fisheries-and-fishermen-welfare/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Fisheries Department, Govt of Tamil Nadu",
+    "source_url": "https://www.fisheries.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "occupation",
+        "operator": "eq",
+        "value": "fisherman",
+        "is_mandatory": true,
+        "description_en": "Must be an active marine fisherman",
+        "description_ta": "செயலில் உள்ள கடல் மீனவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "is_marine_fisherman",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must reside in coastal villages of Ramanathapuram",
+        "description_ta": "ராமநாதபுரம் கடலோர மீனவர் கிராமங்களில் வசிப்பவராக இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Marine Fishermen Welfare Board Registration",
+        "document_name_ta": "மீனவர் நலவாரிய உறுப்பினர் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "Tamil Nadu Fishermen Welfare Board",
+        "issuing_authority_ta": "தமிழ்நாடு மீனவர் நலவாரியம்",
+        "how_to_obtain_en": "Enrolment through District Assistant Director of Fisheries",
+        "how_to_obtain_ta": "மீன்வளத்துறை உதவி இயக்குநர் அலுவலகத்தில் பதிவு",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Aadhaar card copy",
+        "how_to_obtain_ta": "ஆதார் நகல்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Bank Account Passbook",
+        "document_name_ta": "வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank",
+        "issuing_authority_ta": "வங்கி",
+        "how_to_obtain_en": "Bank passbook copy",
+        "how_to_obtain_ta": "வங்கிக் கணக்கு புத்தகம் நகல்",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Register with Primary Fishermen Co-op Society",
+        "title_ta": "மீனவர் கூட்டுறவு சங்கத்தில் பதிவு",
+        "description_en": "Ensure membership is updated with seasonal contribution where applicable.",
+        "description_ta": "உள்ளூர் மீனவர் கூட்டுறவு சங்கத்தில் சந்தா விவரங்களை புதுப்பிக்கவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Verification by Fisheries Department",
+        "title_ta": "மீன்வளத்துறை சரிபார்ப்பு",
+        "description_en": "List certified by Village Fisheries Committee and submitted to Assistant Director.",
+        "description_ta": "கிராம மீன்வளக் குழுவால் சரிபார்க்கப்பட்டு உதவி இயக்குநரிடம் சமர்ப்பிக்கப்படும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Disbursement of ₹6,000",
+        "title_ta": "₹6,000 வங்கி வரவு",
+        "description_en": "Funds deposited directly during the designated lean months.",
+        "description_ta": "குறைவுகால மாதங்களில் பணம் நேரடியாக வங்கியில் வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "TN_FISH_MOTOR_006",
+    "slug": "traditional-craft-motor-subsidy",
+    "official_name_en": "Subsidy for Replacement of Outboard / Inboard Motors (OBM / IBM) for Traditional Fishing Craft",
+    "name_ta": "நாட்டுப்படகுகளுக்கான என்ஜின் மானியத் திட்டம்",
+    "short_description_en": "50% capital subsidy up to ₹30,000 for acquiring modern fuel-efficient outboard/inboard motors for traditional country boats.",
+    "short_description_ta": "பாரம்பரிய நாட்டுப்படகு மீனவர்களுக்கு என்ஜின் வாங்குவதற்காக 50% மானியம் (அதிகபட்சம் ₹30,000 வரை).",
+    "detailed_description_en": "This scheme encourages traditional fishermen in Ramanathapuram operating country crafts (vallaam/kanthil) to replace aging, polluting engines with modern fuel-efficient outboard or inboard motors. It covers 50% of the cost of the motor up to a ceiling of ₹30,000, promoting maritime safety, faster travel to fishing grounds, and lower diesel consumption.",
+    "detailed_description_ta": "நாட்டுப்படகுகளில் மீன்பிடிக்கும் ராமநாதபுரம் மாவட்ட பாரம்பரிய மீனவர்கள் புதிய என்ஜின்கள் வாங்க 50% மானியம் (அதிகபட்சம் ₹30,000 வரை) வழங்கப்படுகிறது. இது கடலில் விரைவாக பயணிக்கவும் டீசல் பயன்பாட்டை குறைக்கவும் உதவுகிறது.",
+    "category": "fisheries",
+    "subcategory": "capital_subsidy",
+    "department_id": "DEPT_FISH_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Traditional country craft fishermen owners in Ramanathapuram",
+    "geographic_scope": "Ramanathapuram & Coastal Tamil Nadu",
+    "financial_benefit_amount": 30000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "one_time",
+    "financial_benefit_desc_en": "50% subsidy of engine purchase cost up to ₹30,000.",
+    "financial_benefit_desc_ta": "என்ஜின் விலையில் 50% மானியம் (அதிகபட்சம் ₹30,000).",
+    "non_financial_benefit_en": "Improved sea safety, reduced operational emissions, faster search & rescue return capability.",
+    "non_financial_benefit_ta": "கடல் பாதுகாப்பு மற்றும் விரைவாக கரை திரும்புவதற்கான வசதி.",
+    "application_method": "offline",
+    "official_application_url": "https://www.fisheries.tn.gov.in/",
+    "official_portal_url": "https://www.fisheries.tn.gov.in/schemes",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Directorate of Fisheries, Tamil Nadu",
+    "source_url": "https://www.fisheries.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "occupation",
+        "operator": "eq",
+        "value": "fisherman",
+        "is_mandatory": true,
+        "description_en": "Must be a traditional fisherman",
+        "description_ta": "பாரம்பரிய நாட்டுப்படகு மீனவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "has_fishing_vessel",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must own a registered traditional fishing craft",
+        "description_ta": "பதிவு செய்யப்பட்ட நாட்டுப்படகு வைத்திருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "vessel_type",
+        "operator": "eq",
+        "value": "traditional",
+        "is_mandatory": true,
+        "description_en": "Vessel must be traditional country craft",
+        "description_ta": "நாட்டுப்படகு வகையைச் சேர்ந்ததாக இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Boat Registration Certificate (Form IV)",
+        "document_name_ta": "படகு பதிவு சான்றிதழ் (படிவம் IV)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Assistant Director of Fisheries (Marine)",
+        "issuing_authority_ta": "மீன்வளத்துறை உதவி இயக்குநர் (கடல்)",
+        "how_to_obtain_en": "Official registration card for the country boat",
+        "how_to_obtain_ta": "மீன்வளத்துறையால் வழங்கப்பட்ட நாட்டுப்படகு பதிவு சான்று",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Authorized Engine Dealer Quotation & Invoice",
+        "document_name_ta": "அங்கீகரிக்கப்பட்ட டீலரின் என்ஜின் விலைப்பட்டியல்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Authorized Marine Engine Dealer",
+        "issuing_authority_ta": "அங்கீகரிக்கப்பட்ட விற்பனையாளர்",
+        "how_to_obtain_en": "Quotation with engine model and serial number",
+        "how_to_obtain_ta": "என்ஜின் விபரங்களுடன் கூடிய ரசீது",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Fishermen Biometric ID & Aadhaar",
+        "document_name_ta": "மீனவர் பயோமெட்ரிக் அட்டை & ஆதார்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Fisheries Dept / UIDAI",
+        "issuing_authority_ta": "மீன்வளத்துறை / UIDAI",
+        "how_to_obtain_en": "Valid biometric identity card",
+        "how_to_obtain_ta": "அடையாள அட்டை நகல்",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Obtain Dealer Quotation",
+        "title_ta": "என்ஜின் விலைப்பட்டியல் பெறவும்",
+        "description_en": "Get an official quotation from an empaneled marine engine manufacturer/dealer.",
+        "description_ta": "அங்கீகரிக்கப்பட்ட என்ஜின் நிறுவனத்திடமிருந்து விலைப்பட்டியல் பெறவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Submit Application at ADF Office",
+        "title_ta": "மீன்வள உதவி இயக்குநர் அலுவலகத்தில் விண்ணப்பிக்கவும்",
+        "description_en": "Submit application with boat registration at Ramanathapuram or Mandapam Assistant Director of Fisheries office.",
+        "description_ta": "ராமநாதபுரம் அல்லது மண்டபம் உதவி இயக்குநர் அலுவலகத்தில் ஆவணங்களை சமர்ப்பிக்கவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Engine Inspection & Subsidy Release",
+        "title_ta": "என்ஜின் ஆய்வு மற்றும் மானிய வரவு",
+        "description_en": "Fisheries Inspector verifies engine fitment on the boat and subsidy is reimbursed to bank account.",
+        "description_ta": "என்ஜின் படகில் பொருத்தப்பட்டதை அதிகாரி ஆய்வு செய்த பின் மானியம் வங்கி கணக்கில் செலுத்தப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "PM_KISAN_007",
+    "slug": "pm-kisan-samman-nidhi",
+    "official_name_en": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "name_ta": "பிரதம மந்திரி கிசான் சம்மான் நிதி (PM-KISAN)",
+    "short_description_en": "Direct income support of ₹6,000 per year in three equal installments of ₹2,000 for all farmer families.",
+    "short_description_ta": "அனைத்து விவசாயக் குடும்பங்களுக்கும் ஆண்டுக்கு ₹6,000 உதவித்தொகை (4 மாதத்திற்கு ஒருமுறை ₹2,000 வீதம் 3 தவணைகளில்).",
+    "detailed_description_en": "PM-KISAN is a central sector scheme providing ₹6,000 annually in three 4-monthly installments of ₹2,000 each directly into the bank accounts of landholding farmers. In Ramanathapuram, thousands of farmers cultivating chilli, paddy, pulses, and cotton across taluks like Paramakudi, Kamuthi, Kadaladi, and Mudukulathur benefit from this direct support for procuring seeds and fertilizers.",
+    "detailed_description_ta": "நிலம் வைத்துள்ள விவசாயக் குடும்பங்களுக்கு ஆண்டுதோறும் ₹6,000 நிதியுதவி. 4 மாதங்களுக்கு ஒருமுறை ₹2,000 வீதம் மூன்று தவணைகளாக விவசாயிகளின் வங்கிக் கணக்கில் நேரடியாக வரவு வைக்கப்படுகிறது. விதை, உரம் போன்ற இடுபொருட்கள் வாங்குவதற்கு இத்தொகை பயன்படுகிறது.",
+    "category": "agriculture",
+    "subcategory": "income_support",
+    "department_id": "DEPT_AGRI_RMD",
+    "government_level": "central",
+    "target_beneficiaries": "All landholding farmer families in Ramanathapuram and India",
+    "geographic_scope": "All India",
+    "financial_benefit_amount": 6000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "annual",
+    "financial_benefit_desc_en": "₹6,000 per year paid in three installments of ₹2,000 each via DBT.",
+    "financial_benefit_desc_ta": "ஆண்டுக்கு ₹6,000 மூன்று தவணைகளாக (தவணைக்கு ₹2,000) வங்கிக் கணக்கில் வரவு வைக்கப்படும்.",
+    "non_financial_benefit_en": "Timely financial liquidity ahead of planting seasons (Samba/Navarai/Kuruvai).",
+    "non_financial_benefit_ta": "விதைப்பு காலங்களில் உரம் மற்றும் விதை வாங்க உடனடி நிதி உதவி.",
+    "application_method": "both",
+    "official_application_url": "https://pmkisan.gov.in/",
+    "official_portal_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "application_fees": "Free / இலவசம் (e-Sevai fee ₹15)",
+    "source_name": "Ministry of Agriculture & Farmers Welfare / TN Agrisnet",
+    "source_url": "https://pmkisan.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "occupation",
+        "operator": "eq",
+        "value": "farmer",
+        "is_mandatory": true,
+        "description_en": "Must be an active cultivator / farmer",
+        "description_ta": "விவசாயத் தொழில் செய்பவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "has_patta_land",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must hold cultivable agricultural land with land record (Patta)",
+        "description_ta": "விவசாய நிலப் பட்டா வைத்திருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Land Patta / Chitta",
+        "document_name_ta": "நிலப் பட்டா / சிட்டா நகல்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department (Tamil Nilam Portal)",
+        "issuing_authority_ta": "வருவாய்த்துறை / தமிழ் நிலம் தளம்",
+        "how_to_obtain_en": "Download online from eservices.tn.gov.in or from VAO",
+        "how_to_obtain_ta": "eservices.tn.gov.in தளம் மூலம் பதிவிறக்கம் செய்யலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Aadhaar Card with Mobile OTP Linkage",
+        "document_name_ta": "ஆதார் அட்டை (கைபேசி எண் இணைக்கப்பட்டது)",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Used for mandatory online e-KYC",
+        "how_to_obtain_ta": "கட்டாய e-KYC சரிபார்ப்புக்கு தேவை",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Bank Passbook with NPCI Seeding",
+        "document_name_ta": "NPCI இணைக்கப்பட்ட வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank",
+        "issuing_authority_ta": "வங்கி",
+        "how_to_obtain_en": "Aadhaar seeded bank account",
+        "how_to_obtain_ta": "ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Farmer Registration on PM-KISAN Portal or e-Sevai",
+        "title_ta": "PM-KISAN தளம் அல்லது இ-சேவை மையத்தில் பதிவு",
+        "description_en": "Self-register on pmkisan.gov.in or through nearest e-Sevai centre with Patta and Aadhaar.",
+        "description_ta": "pmkisan.gov.in இணையதளம் அல்லது அருகிலுள்ள இ-சேவை மையத்தில் பட்டா விவரங்களுடன் பதிவு செய்யவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Complete Biometric / OTP e-KYC",
+        "title_ta": "e-KYC சரிபார்ப்பை முடிக்கவும்",
+        "description_en": "Complete mandatory OTP or Biometric e-KYC using Aadhaar.",
+        "description_ta": "ஆதார் மூலமாக ஓடிபி அல்லது விரல்ரேகை e-KYC சரிபார்ப்பை முடிக்கவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "State & District Revenue Verification",
+        "title_ta": "வருவாய்த்துறை மற்றும் வேளாண்மைத்துறை ஒப்புதல்",
+        "description_en": "VAO and Assistant Director of Agriculture verify land records on Tamil Nilam.",
+        "description_ta": "கிராம நிர்வாக அலுவலர் நில ஆவணங்களை சரிபார்த்து ஒப்புதல் அளிப்பார்."
+      },
+      {
+        "step_number": 4,
+        "title_en": "Installment Credit via DBT",
+        "title_ta": "நேரடி தவணை வரவு",
+        "description_en": "₹2,000 credited every 4 months directly to the linked account.",
+        "description_ta": "ஒவ்வொரு 4 மாதத்திற்கும் ₹2,000 வங்கி கணக்கில் நேரடியாக வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "PMFBY_CROP_INSURANCE_008",
+    "slug": "pmfby-crop-insurance-ramanathapuram",
+    "official_name_en": "Pradhan Mantri Fasal Bima Yojana (PMFBY Crop Insurance - Ramanathapuram)",
+    "name_ta": "பிரதம மந்திரி பயிர் காப்பீட்டுத் திட்டம் (ராமநாதபுரம் சிறப்பு கவனம்)",
+    "short_description_en": "Comprehensive financial protection against non-preventable natural risks (drought, cyclone, unseasonal rain) for Ramanathapuram notified crops.",
+    "short_description_ta": "வறட்சி, புயல், பருவம் தவறிய மழையால் ஏற்படும் பயிர் இழப்பிற்கு முழுமையான இழப்பீடு வழங்கும் பயிர் காப்பீட்டுத் திட்டம்.",
+    "detailed_description_en": "Ramanathapuram is a drought-prone coastal district heavily reliant on monsoon rains. Under PMFBY, crops like Samba Paddy, Ramnad Mundu Chilli, Cotton, and Pulses are notified at revenue village level. Farmers pay an extremely nominal premium (1.5% for Rabi crops, 2% for Kharif, 5% for commercial/horticultural crops like Chilli) while the central and state governments subsidize the rest. Claims are settled based on automated Crop Cutting Experiments (CCE) and satellite weather indices.",
+    "detailed_description_ta": "ராமநாதபுரம் மாவட்டத்தில் வறட்சி மற்றும் இயற்கை இடர்பாடுகளால் ஏற்படும் பயிர் இழப்பிலிருந்து விவசாயிகளை பாதுகாக்க சம்பா நெல், ராமநாதபுரம் முண்டு மிளகாய், பருத்தி போன்ற பயிர்களுக்கு காப்பீடு வழங்கப்படுகிறது. விவசாயிகள் சொற்ப பிரீமியமே (1.5% - 2%) செலுத்த வேண்டும், மீதமுள்ள தொகையை அரசே ஏற்கும்.",
+    "category": "agriculture",
+    "subcategory": "crop_insurance",
+    "department_id": "DEPT_AGRI_RMD",
+    "government_level": "central",
+    "target_beneficiaries": "All farmers (loanee and non-loanee) growing notified crops in Ramanathapuram",
+    "geographic_scope": "Ramanathapuram District",
+    "financial_benefit_amount": 75000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "per_season",
+    "financial_benefit_desc_en": "Sum insured up to ₹70,000 - ₹85,000 per hectare for paddy and Mundu chilli based on yield loss assessment.",
+    "financial_benefit_desc_ta": "பயிர் இழப்பிற்கு ஏற்ப எக்டேருக்கு ₹70,000 முதல் ₹85,000 வரை இழப்பீடு.",
+    "non_financial_benefit_en": "Drought resilience, credit protection against agricultural loan default, stabilization of farm incomes.",
+    "non_financial_benefit_ta": "வறட்சி பாதிப்பிலிருந்து மீள்வதுடன் விவசாய கடன்களை அடைக்க உதவுகிறது.",
+    "application_method": "both",
+    "official_application_url": "https://pmfby.gov.in/",
+    "official_portal_url": "https://ramanathapuram.nic.in/department/agriculture-department/",
+    "application_fees": "Nominal premium 1.5% - 2%",
+    "source_name": "Joint Director of Agriculture, Ramanathapuram / PMFBY Portal",
+    "source_url": "https://ramanathapuram.nic.in/department/agriculture-department/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "occupation",
+        "operator": "eq",
+        "value": "farmer",
+        "is_mandatory": true,
+        "description_en": "Must be a farmer cultivating notified crops in Ramanathapuram",
+        "description_ta": "ராமநாதபுரம் மாவட்டத்தில் அறிவிக்கப்பட்ட பயிர்களை சாகுபடி செய்யும் விவசாயியாக இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Adangal / Cultivation Certificate issued by VAO",
+        "document_name_ta": "கிராம நிர்வாக அலுவலர் (VAO) வழங்கிய அடங்கல் சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Village Administrative Officer (VAO)",
+        "issuing_authority_ta": "கிராம நிர்வாக அலுவலர்",
+        "how_to_obtain_en": "Obtain from village VAO or e-Adangal online portal",
+        "how_to_obtain_ta": "VAO அலுவலகத்திலோ அல்லது இ-அடங்கல் மூலமாகவோ பெறலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Land Patta / Chitta Copy",
+        "document_name_ta": "பட்டா / சிட்டா நகல்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department",
+        "issuing_authority_ta": "வருவாய்த்துறை",
+        "how_to_obtain_en": "Anywhere Anytime e-services (Tamil Nilam)",
+        "how_to_obtain_ta": "தமிழ் நிலம் தளம் மூலம் பெறலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Copy of Aadhaar",
+        "how_to_obtain_ta": "ஆதார் அட்டை நகல்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Bank Passbook with Active Account",
+        "document_name_ta": "வங்கி சேமிப்புக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank",
+        "issuing_authority_ta": "வங்கி",
+        "how_to_obtain_en": "Bank account where claim will be deposited",
+        "how_to_obtain_ta": "இழப்பீட்டுத் தொகை வரவு வைக்கப்பட வேண்டிய வங்கிக் கணக்கு",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Obtain Sowing Certificate / Adangal",
+        "title_ta": "அடங்கல் / சாகுபடி சான்று பெறவும்",
+        "description_en": "Get your sowing certificate / Adangal mentioning crop name and survey number from the local VAO.",
+        "description_ta": "சர்வே எண் மற்றும் பயிர் விவரங்கள் அடங்கிய அடங்கலை VAO-விடம் பெறவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Pay Premium before Cut-off Date",
+        "title_ta": "கடைசி தேதிக்குள் பிரீமியம் செலுத்தவும்",
+        "description_en": "Enroll at nearest Primary Agricultural Co-op Bank (PACCS), Commercial Bank, or Common Service Centre (e-Sevai).",
+        "description_ta": "தொடக்க வேளாண்மை கூட்டுறவு வங்கி அல்லது இ-சேவை மையத்தில் காப்பீட்டு பிரீமியத்தை செலுத்தவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Receive Policy Acknowledgement Receipt",
+        "title_ta": "காப்பீட்டு ரசீது பெறவும்",
+        "description_en": "Verify the policy acknowledgement number and save receipt for tracking claim status.",
+        "description_ta": "காப்பீட்டு விண்ணப்ப எண் அடங்கிய ரசீதை பாதுகாப்பாக வைத்துக்கொள்ளவும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "TN_AGRI_DRIP_009",
+    "slug": "micro-irrigation-subsidy-scheme",
+    "official_name_en": "Micro Irrigation Scheme (Drip & Sprinkler Irrigation Subsidy)",
+    "name_ta": "நுண்ணீர்ப் பாசன மானியத் திட்டம் (சொட்டுநீர் & தெளிப்புநீர் பாசனம்)",
+    "short_description_en": "100% subsidy for Small & Marginal farmers and 75% for Other farmers for installing drip and sprinkler systems.",
+    "short_description_ta": "சிறு, குறு விவசாயிகளுக்கு 100% மானியத்திலும், இதர விவசாயிகளுக்கு 75% மானியத்திலும் சொட்டுநீர் மற்றும் தெளிப்புநீர் பாசன அமைப்புகள்.",
+    "detailed_description_en": "Given Ramanathapuram's semi-arid climate and groundwater scarcity, micro-irrigation is vital for conserving water while achieving high crop yields in crops like Ramnad Mundu Chilli, vegetables, and fruit orchards. Under the PMKSY Per Drop More Crop initiative, the Tamil Nadu Government provides 100% full subsidy for small and marginal farmers (owning up to 5 acres) and 75% subsidy for other farmers.",
+    "detailed_description_ta": "நிலத்தடி நீர் பற்றாக்குறை உள்ள ராமநாதபுரம் மாவட்டத்தில் மிளகாய், காய்கறிகள் சாகுபடிக்கு நீர் சிக்கனத்தை ஏற்படுத்த 100% மானியத்தில் சொட்டுநீர் பாசன அமைப்புகள் அமைத்துத் தரப்படுகின்றன.",
+    "category": "agriculture",
+    "subcategory": "irrigation_subsidy",
+    "department_id": "DEPT_AGRI_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Small, marginal, and large farmers cultivating horticultural/agricultural crops",
+    "geographic_scope": "Ramanathapuram & Tamil Nadu",
+    "financial_benefit_amount": 115000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "per_hectare",
+    "financial_benefit_desc_en": "100% subsidy (up to ₹1,15,000 per hectare) for small/marginal farmers.",
+    "financial_benefit_desc_ta": "சிறு, குறு விவசாயிகளுக்கு 100% மானியம் (எக்டேருக்கு அதிகபட்சம் ₹1,15,000 வரை).",
+    "non_financial_benefit_en": "Saves 40-60% irrigation water, increases crop yields by 30-50%, enables fertigation directly to root zones.",
+    "non_financial_benefit_ta": "40% முதல் 60% வரை நீர் சேமிப்பு மற்றும் 30% கூடுதல் விளைச்சல்.",
+    "application_method": "online",
+    "official_application_url": "https://tnhorticulture.tn.gov.in/",
+    "official_portal_url": "https://www.tnagrisnet.tn.gov.in/home/schemes/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Department of Horticulture & Plantation Crops / Agrisnet",
+    "source_url": "https://tnhorticulture.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "occupation",
+        "operator": "eq",
+        "value": "farmer",
+        "is_mandatory": true,
+        "description_en": "Must be an active cultivator with irrigation source (well/borewell)",
+        "description_ta": "பாசன நீர் ஆதாரம் (கிணறு/போர்வெல்) உள்ள விவசாயியாக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "has_patta_land",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must own patta land",
+        "description_ta": "பட்டா நிலம் வைத்திருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Land Patta, Chitta & FMB Sketch",
+        "document_name_ta": "பட்டா, சிட்டா மற்றும் நில வரைபடம் (FMB)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department",
+        "issuing_authority_ta": "வருவாய்த்துறை",
+        "how_to_obtain_en": "Tamil Nilam portal download",
+        "how_to_obtain_ta": "தமிழ் நிலம் தளம் மூலம் பெறலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Small / Marginal Farmer Certificate",
+        "document_name_ta": "சிறு / குறு விவசாயி சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Tahsildar / e-Sevai",
+        "issuing_authority_ta": "வட்டாட்சியர் / இ-சேவை",
+        "how_to_obtain_en": "Apply via e-Sevai centre",
+        "how_to_obtain_ta": "இ-சேவை மையம் மூலம் பெறலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Soil and Water Test Report",
+        "document_name_ta": "மண் மற்றும் பாசன நீர் பரிசோதனை அறிக்கை",
+        "is_mandatory": true,
+        "issuing_authority_en": "District Soil Testing Lab, Ramanathapuram",
+        "issuing_authority_ta": "மாவட்ட மண் பரிசோதனை கூடம், ராமநாதபுரம்",
+        "how_to_obtain_en": "Test done at Collectorate complex lab",
+        "how_to_obtain_ta": "ஆட்சியர் வளாகத்தில் உள்ள பரிசோதனை கூடத்தில் பெறலாம்",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Copy of Aadhaar",
+        "how_to_obtain_ta": "ஆதார் அட்டை நகல்",
+        "digital_availability": "online"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Register on Horticulture MIS Portal",
+        "title_ta": "தோட்டக்கலைத்துறை MIS தளத்தில் பதிவு",
+        "description_en": "Apply online on tnhorticulture.tn.gov.in or visit the Block Assistant Director of Horticulture office.",
+        "description_ta": "tnhorticulture.tn.gov.in தளத்திலோ அல்லது வட்டார தோட்டக்கலை உதவி இயக்குநர் அலுவலகத்திலோ பதிவு செய்யவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Select Empaneled Drip Company",
+        "title_ta": "அங்கீகரிக்கப்பட்ட நிறுவனத்தை தேர்வு செய்யவும்",
+        "description_en": "Choose from state-approved micro-irrigation manufacturers who will conduct field survey and design layout.",
+        "description_ta": "அரசு அங்கீகரித்த சொட்டுநீர் நிறுவனத்தை தேர்வு செய்து கள அளவீடு செய்ய வைக்கவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Installation and Field Verification",
+        "title_ta": "அமைத்தல் மற்றும் கள ஆய்வு",
+        "description_en": "Officers inspect the installed drip system and GPS-tag the field for direct subsidy payment to the company.",
+        "description_ta": "அதிகாரிகள் நேரில் ஆய்வு செய்து ஜி.பி.எஸ் புகைப்படம் எடுத்த பின் மானியம் விடுவிக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_CMCHIS_010",
+    "slug": "chief-ministers-comprehensive-health-insurance-scheme",
+    "official_name_en": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "name_ta": "முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம்",
+    "short_description_en": "Cashless hospitalization coverage of up to ₹5,00,000 per family per year across empaneled government and private hospitals.",
+    "short_description_ta": "அங்கீகரிக்கப்பட்ட அரசு மற்றும் தனியார் மருத்துவமனைகளில் குடும்பத்திற்கு ஆண்டுக்கு ₹5,00,000 வரை கட்டணமில்லா சிகிச்சை.",
+    "detailed_description_en": "CMCHIS provides cashless treatment for 1,500+ specified medical and surgical procedures up to ₹5 lakh annually per eligible family in Tamil Nadu. The scheme covers specialized tertiary care, cancer treatments, heart surgeries, neonatal care, and kidney transplants. Families with annual income below ₹1,20,000 enrolled on Smart Family Cards are eligible.",
+    "detailed_description_ta": "ஏழை எளிய மக்களுக்கு உயர்தர மருத்துவ சிகிச்சைகள் கட்டணமின்றி கிடைக்க அரசு செயல்படுத்தும் விரிவான காப்பீட்டு திட்டம். இதயம், புற்றுநோய், சிறுநீரகம் உள்ளிட்ட 1,500-க்கும் மேற்பட்ட சிகிச்சைகளுக்கு குடும்பத்திற்கு ஆண்டுக்கு ₹5 லட்சம் வரை கட்டணமில்லா சிகிச்சை வசதி.",
+    "category": "health",
+    "subcategory": "health_insurance",
+    "department_id": "DEPT_HEALTH_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Low-income families with annual income under ₹1,20,000 in Tamil Nadu",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 500000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "annual",
+    "financial_benefit_desc_en": "Cashless insurance coverage up to ₹5,00,000 per year per family.",
+    "financial_benefit_desc_ta": "குடும்பத்திற்கு ஆண்டுக்கு ₹5,00,000 வரை ரொக்கமில்லா சிகிச்சை காப்பீடு.",
+    "non_financial_benefit_en": "Access to top private and government tertiary care hospitals without out-of-pocket medical expenditure.",
+    "non_financial_benefit_ta": "செலவின்றி தரமான மருத்துவமனைகளில் அறுவை சிகிச்சை பெறும் வசதி.",
+    "application_method": "both",
+    "official_application_url": "https://www.cmchistn.com/",
+    "official_portal_url": "https://www.myscheme.gov.in/schemes/cmchis",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Tamil Nadu Health Systems Project / CMCHIS",
+    "source_url": "https://www.cmchistn.com/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "max_annual_income",
+        "operator": "lte",
+        "value": "120000",
+        "is_mandatory": true,
+        "description_en": "Annual family income must not exceed ₹1,20,000",
+        "description_ta": "குடும்ப ஆண்டு வருமானம் ₹1,20,000-க்குள் இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Smart Family Card (Ration Card)",
+        "document_name_ta": "குடும்ப அட்டை (ரேஷன் கார்டு)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Civil Supplies Department",
+        "issuing_authority_ta": "உணவுப்பொருள் வழங்கல் துறை",
+        "how_to_obtain_en": "Valid smart card",
+        "how_to_obtain_ta": "செல்லுபடியாகும் குடும்ப அட்டை",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Income Certificate (Annual income < ₹1.2 lakh)",
+        "document_name_ta": "வருமானச் சான்றிதழ் (ஆண்டு வருமானம் ₹1.2 லட்சத்திற்குள்)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department (Tahsildar)",
+        "issuing_authority_ta": "வட்டாட்சியர் / இ-சேவை",
+        "how_to_obtain_en": "Obtained via e-Sevai centre",
+        "how_to_obtain_ta": "இ-சேவை மையம் மூலம் பெறலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Aadhaar Card of all family members",
+        "document_name_ta": "குடும்ப உறுப்பினர்கள் அனைவரின் ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Aadhaar card copies",
+        "how_to_obtain_ta": "ஆதார் நகல்கள்",
+        "digital_availability": "online"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Visit CMCHIS Enrolment Centre at Collectorate / Govt Hospital",
+        "title_ta": "ஆட்சியர் அலுவலகம் / அரசு மருத்துவமனை பதிவு மையத்தை அணுகவும்",
+        "description_en": "Go with family to the CMCHIS kiosk at Ramanathapuram Government Medical College Hospital or District Collectorate.",
+        "description_ta": "ராமநாதபுரம் அரசு மருத்துவக் கல்லூரி மருத்துவமனை அல்லது ஆட்சியர் அலுவலக மையத்திற்கு நேரில் செல்லவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Biometric Photo & Fingerprint Capture",
+        "title_ta": "புகைப்படம் மற்றும் கைரேகை பதிவு",
+        "description_en": "Kiosk staff captures biometric photo and fingerprints of all family members.",
+        "description_ta": "அனைத்து குடும்ப உறுப்பினர்களின் புகைப்படம் மற்றும் விரல்ரேகை பதிவு செய்யப்படும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Instant Smart Card Issuance",
+        "title_ta": "காப்பீட்டு அட்டை பெறுதல்",
+        "description_en": "Receive laminated CMCHIS URN Smart Card immediately, usable across any impaneled hospital in Tamil Nadu.",
+        "description_ta": "உடனடியாக வழங்கப்படும் URN காப்பீட்டு அட்டையைக் கொண்டு மருத்துவமனைகளில் சிகிச்சை பெறலாம்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_MUTHULAKSHMI_011",
+    "slug": "dr-muthulakshmi-reddy-maternity-benefit-scheme",
+    "official_name_en": "Dr. Muthulakshmi Reddy Maternity Benefit Scheme",
+    "name_ta": "டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு நிதி உதவித் திட்டம்",
+    "short_description_en": "₹18,000 maternity assistance including ₹14,000 cash in 5 installments and 2 nutrition kits worth ₹4,000 for pregnant mothers.",
+    "short_description_ta": "கர்ப்பிணித் தாய்மார்களுக்கு ₹14,000 ரொக்க உதவி மற்றும் ₹4,000 மதிப்புள்ள 2 ஊட்டச்சத்து பெட்டகங்கள் உட்பட மொத்தம் ₹18,000 உதவி.",
+    "detailed_description_en": "Designed to provide nutritional support and wage compensation for poor pregnant women, this scheme provides ₹18,000 in assistance: ₹14,000 cash transferred in 5 stages (early pregnancy registration, 4th month, institutional delivery, 3rd dose child vaccination, and measles vaccination) along with two Amma Maternity Nutrition Kits containing nutritional supplements, protein powder, and iron tonics.",
+    "detailed_description_ta": "ஏழை கர்ப்பிணிப் பெண்களுக்கு ஊட்டச்சத்து மற்றும் பிரசவ கால இழப்பீடாக ₹18,000 வழங்கும் திட்டம். 5 தவணைகளில் ₹14,000 ரொக்கமும், 2 ஊட்டச்சத்து பெட்டகங்களும் (விலைமதிப்பு ₹4,000) ஆரம்ப சுகாதார நிலையங்கள் மூலம் வழங்கப்படுகின்றன.",
+    "category": "women_child",
+    "subcategory": "maternity_benefit",
+    "department_id": "DEPT_HEALTH_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Poor pregnant mothers delivering in government medical institutions in Tamil Nadu",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 18000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "one_time",
+    "financial_benefit_desc_en": "₹14,000 cash in 5 installments + 2 nutrition kits worth ₹4,000.",
+    "financial_benefit_desc_ta": "5 தவணைகளில் ₹14,000 ரொக்கம் + ₹4,000 மதிப்புள்ள ஊட்டச்சத்து பொருட்கள்.",
+    "non_financial_benefit_en": "Prevents maternal and infant malnutrition, promotes 100% institutional deliveries.",
+    "non_financial_benefit_ta": "தாய்-சேய் ஊட்டச்சத்து பாதுகாப்பு மற்றும் மருத்துவமனை பிரசவத்தை உறுதி செய்தல்.",
+    "application_method": "both",
+    "official_application_url": "https://picme.tn.gov.in/",
+    "official_portal_url": "https://www.myscheme.gov.in/schemes/dmrmbs",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Directorate of Public Health & Preventive Medicine, Tamil Nadu",
+    "source_url": "https://picme.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "gender",
+        "operator": "eq",
+        "value": "female",
+        "is_mandatory": true,
+        "description_en": "Applicant must be a pregnant woman",
+        "description_ta": "விண்ணப்பதாரர் கர்ப்பிணிப் பெண்ணாக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "min_age",
+        "operator": "gte",
+        "value": "19",
+        "is_mandatory": true,
+        "description_en": "Mother must be at least 19 years old at marriage/pregnancy",
+        "description_ta": "குறைந்தபட்சம் 19 வயது பூர்த்தியடைந்திருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "PICME Registration Number (RCH ID)",
+        "document_name_ta": "PICME பதிவு எண் (RCH அடையாள எண்)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Village Health Nurse (VHN) / Primary Health Centre (PHC)",
+        "issuing_authority_ta": "கிராம சுகாதார செவிலியர் / அரசு ஆரம்ப சுகாதார நிலையம்",
+        "how_to_obtain_en": "Registered before 12th week of pregnancy with local VHN",
+        "how_to_obtain_ta": "கர்ப்பமான 12 வாரங்களுக்குள் கிராம செவிலியரிடம் பதிவு செய்ய வேண்டும்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Mother-Child Protection Card (MCP Card)",
+        "document_name_ta": "தாய் சேய் நல அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "Public Health Department",
+        "issuing_authority_ta": "பொது சுகாதாரத் துறை",
+        "how_to_obtain_en": "Issued at PHC during antenatal checkup",
+        "how_to_obtain_ta": "ஆரம்ப சுகாதார நிலையத்தில் வழங்கப்படும்",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Aadhaar Card & Bank Account Passbook",
+        "document_name_ta": "ஆதார் அட்டை & வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI / Bank",
+        "issuing_authority_ta": "UIDAI / வங்கி",
+        "how_to_obtain_en": "Aadhaar linked mother's bank account",
+        "how_to_obtain_ta": "ஆதார் இணைக்கப்பட்ட தாயின் சேமிப்புக் கணக்கு",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Register Pregnancy with VHN / PHC",
+        "title_ta": "கிராம செவிலியரிடம் கர்ப்பத்தை பதிவு செய்யவும்",
+        "description_en": "Register within 12 weeks of pregnancy to get the unique 12-digit RCH ID.",
+        "description_ta": "கர்ப்பமான 12 வாரங்களுக்குள் பதிவு செய்து 12 இலக்க RCH எண்ணைப் பெறவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Attend Regular Antenatal Health Checkups",
+        "title_ta": "வழக்கமான மருத்துவப் பரிசோதனைகள்",
+        "description_en": "Complete required prenatal checkups and receive the 1st nutrition kit.",
+        "description_ta": "மருத்துவப் பரிசோதனைகளை முடித்து முதல் ஊட்டச்சத்து பெட்டகத்தைப் பெறவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Institutional Delivery at Government Hospital",
+        "title_ta": "அரசு மருத்துவமனையில் பிரசவம்",
+        "description_en": "Deliver at Primary Health Centre, Taluk Hospital, or District Medical College to receive delivery installment.",
+        "description_ta": "அரசு மருத்துவமனையில் பிரசவம் நிகழும் போது பிரசவ தவணைத் தொகை வரவு வைக்கப்படும்."
+      },
+      {
+        "step_number": 4,
+        "title_en": "Complete Child Immunization",
+        "title_ta": "குழந்தைக்கான தடுப்பூசி நிறைவு",
+        "description_en": "Final cash installments are credited following completion of OPV/Pentavalent and Measles vaccinations.",
+        "description_ta": "குழந்தைக்கான தடுப்பூசிகள் முடிவடைந்ததும் இறுதி தவணைகள் வங்கிக்கு வரும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_IGNOAPS_012",
+    "slug": "indira-gandhi-old-age-pension-scheme",
+    "official_name_en": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS) / TN OAP",
+    "name_ta": "முதியோர் உதவித்தொகை திட்டம் (OAP)",
+    "short_description_en": "Monthly pension of ₹1,000 for destitute senior citizens aged 60 and above.",
+    "short_description_ta": "60 வயது மற்றும் அதற்கு மேற்பட்ட ஆதரவற்ற முதியோருக்கு மாதம் ₹1,000 சமூகப் பாதுகாப்பு ஓய்வூதியம்.",
+    "detailed_description_en": "Under the Social Security Pension scheme administered by the Revenue Department, destitute elderly persons residing in Ramanathapuram aged 60 and above with no independent livelihood or financial support from adult children are eligible for a monthly pension of ₹1,000 directly credited to their bank accounts.",
+    "detailed_description_ta": "வருவாய்த் துறையால் செயல்படுத்தப்படும் சமூகப் பாதுகாப்புத் திட்டம். 60 வயது நிரம்பிய, உழைக்க இயலாத மற்றும் ஆதரவற்ற முதியோருக்கு மாதம் ₹1,000 உதவித்தொகை நேரடியாக வங்கிக் கணக்கில் வழங்கப்படுகிறது.",
+    "category": "pensions",
+    "subcategory": "senior_citizens",
+    "department_id": "DEPT_TALUK_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Destitute elderly citizens aged 60+ in Ramanathapuram",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 1000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "monthly",
+    "financial_benefit_desc_en": "₹1,000 per month credited directly via DBT.",
+    "financial_benefit_desc_ta": "மாதந்தோறும் ₹1,000 வங்கிக் கணக்கில் நேரடியாக வரவு வைக்கப்படும்.",
+    "non_financial_benefit_en": "Free bus pass travel on state transport buses, monthly free rice under social security.",
+    "non_financial_benefit_ta": "அரசுப் பேருந்துகளில் இலவச பயண சலுகை மற்றும் ரேஷனில் இலவச அரிசி.",
+    "application_method": "both",
+    "official_application_url": "https://www.tnesevai.tn.gov.in/citizen/",
+    "official_portal_url": "https://ramanathapuram.nic.in/services/",
+    "application_fees": "Free / இலவசம் (e-Sevai fee ₹60)",
+    "source_name": "Revenue and Disaster Management Department, Tamil Nadu",
+    "source_url": "https://ramanathapuram.nic.in/services/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "min_age",
+        "operator": "gte",
+        "value": "60",
+        "is_mandatory": true,
+        "description_en": "Applicant must be aged 60 years or above",
+        "description_ta": "விண்ணப்பதாரருக்கு 60 வயது அல்லது அதற்கு மேல் இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "max_annual_income",
+        "operator": "lte",
+        "value": "100000",
+        "is_mandatory": true,
+        "description_en": "Must be below the poverty line (income under ₹1,00,000/year)",
+        "description_ta": "வறுமைக் கோட்டிற்கு கீழ் இருக்க வேண்டும் (ஆண்டு வருமானம் ₹1 லட்சத்திற்குள்)"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Age Proof (Aadhaar / Voter ID / Birth Certificate)",
+        "document_name_ta": "வயதுச் சான்றிதழ் (ஆதார் / வாக்காளர் அட்டை)",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI / Election Commission",
+        "issuing_authority_ta": "UIDAI / தேர்தல் ஆணையம்",
+        "how_to_obtain_en": "Official identity card showing date of birth",
+        "how_to_obtain_ta": "பிறந்த தேதியுடன் கூடிய அடையாள அட்டை",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Destitute Certificate / VAO Verification Report",
+        "document_name_ta": "ஆதரவற்றோர் சான்று / கிராம நிர்வாக அலுவலர் அறிக்கை",
+        "is_mandatory": true,
+        "issuing_authority_en": "Village Administrative Officer (VAO)",
+        "issuing_authority_ta": "கிராம நிர்வாக அலுவலர் (VAO)",
+        "how_to_obtain_en": "Report confirmed during field enquiry",
+        "how_to_obtain_ta": "கள ஆய்வின் போது VAO உறுதி செய்வார்",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Smart Family Card (Ration Card)",
+        "document_name_ta": "குடும்ப அட்டை (ரேஷன் கார்டு)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Civil Supplies Dept",
+        "issuing_authority_ta": "உணவுப்பொருள் வழங்கல் துறை",
+        "how_to_obtain_en": "Smart card copy",
+        "how_to_obtain_ta": "ரேஷன் கார்டு நகல்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Bank / Post Office Savings Account Passbook",
+        "document_name_ta": "வங்கி / தபால் நிலைய சேமிப்புக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank / Post Office",
+        "issuing_authority_ta": "வங்கி / தபால் நிலையம்",
+        "how_to_obtain_en": "Active individual account in senior citizen's name",
+        "how_to_obtain_ta": "முதியோரின் பெயரிலான தனி சேமிப்புக் கணக்கு",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Submit Application at e-Sevai Centre or Taluk Office",
+        "title_ta": "இ-சேவை மையம் அல்லது தாலுகா அலுவலகத்தில் விண்ணப்பிக்கவும்",
+        "description_en": "Submit an online application through e-Sevai or directly at your Taluk Tahsildar office.",
+        "description_ta": "இ-சேவை மையம் மூலமாகவோ அல்லது வட்டாட்சியர் அலுவலகத்திலோ விண்ணப்பத்தை சமர்ப்பிக்கவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Field Enquiry by Revenue Inspector (RI) and VAO",
+        "title_ta": "வருவாய் ஆய்வாளர் & VAO கள விசாரணை",
+        "description_en": "Officials visit applicant's home to verify age, living conditions, and absence of adequate support.",
+        "description_ta": "அதிகாரிகள் நேரில் வந்து வயது மற்றும் ஆதரவற்ற நிலையை ஆய்வு செய்வார்கள்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Special Tahsildar (SSS) Sanction Order",
+        "title_ta": "தனி வட்டாட்சியர் (சமூக பாதுகாப்பு திட்டம்) ஆணை",
+        "description_en": "Pension order issued and monthly ₹1,000 starts through DBT or doorstep postal delivery.",
+        "description_ta": "ஓய்வூதிய ஆணை பிறப்பிக்கப்பட்டு மாதம் ₹1,000 வங்கி அல்லது அஞ்சல் மூலம் வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "TN_DISABILITY_PENSION_014",
+    "slug": "severely-differently-abled-maintenance-allowance",
+    "official_name_en": "Maintenance Allowance for Severely Differently Abled Persons",
+    "name_ta": "கடுமையாக மாற்றுத்திறனாளிகளுக்கான மாதாந்திர பராமரிப்பு உதவித்தொகை",
+    "short_description_en": "Monthly financial allowance of ₹2,000 for persons with 75% or higher disability or intellectual disabilities.",
+    "short_description_ta": "75% மற்றும் அதற்கு மேற்பட்ட ஊனம் அல்லது மனவளர்ச்சி குன்றிய மாற்றுத்திறனாளிகளுக்கு மாதம் ₹2,000 பராமரிப்பு உதவித்தொகை.",
+    "detailed_description_en": "Administered by the Department for the Welfare of Differently Abled Persons, this scheme provides a vital monthly financial safety net of ₹2,000 for severely disabled persons, persons with cerebral palsy, muscular dystrophy, and intellectual impairment across all taluks in Ramanathapuram.",
+    "detailed_description_ta": "மாற்றுத்திறனாளிகள் நலத்துறையின் கீழ் 75% மற்றும் அதற்கு மேற்பட்ட ஊனம் உடையோருக்கும், தசைச்சிதைவு நோய் மற்றும் மனவளர்ச்சி குறைபாடு உள்ளவர்களுக்கும் மாதம் ₹2,000 பராமரிப்பு உதவித்தொகையாக வழங்கப்படுகிறது.",
+    "category": "disability",
+    "subcategory": "pensions",
+    "department_id": "DEPT_DISABILITY_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Persons with 75%+ disability or intellectual impairment in Ramanathapuram",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 2000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "monthly",
+    "financial_benefit_desc_en": "₹2,000 per month credited directly to the beneficiary or guardian bank account.",
+    "financial_benefit_desc_ta": "மாதந்தோறும் ₹2,000 பயனாளி அல்லது காப்பாளரின் வங்கிக் கணக்கில் வரவு வைக்கப்படும்.",
+    "non_financial_benefit_en": "Free assistive devices (wheelchairs, tri-cycles, hearing aids) and free government bus passes.",
+    "non_financial_benefit_ta": "இலவச உதவி உபகரணங்கள் (சக்கர நாற்காலி, செவித்திறன் கருவி) மற்றும் இலவச பேருந்து பயண அட்டை.",
+    "application_method": "both",
+    "official_application_url": "https://www.swavlambancard.gov.in/",
+    "official_portal_url": "https://ramanathapuram.nic.in/services/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "District Differently Abled Welfare Office, Ramanathapuram",
+    "source_url": "https://ramanathapuram.nic.in/department/differently-abled-welfare-office/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "disability_required",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be a differently abled person",
+        "description_ta": "மாற்றுத்திறனாளியாக இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Unique Disability ID (UDID) Card / Medical Board Disability Certificate",
+        "document_name_ta": "UDID அட்டை / மருத்துவக் குழு மாற்றுத்திறனாளி சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "District Medical Board, Ramanathapuram",
+        "issuing_authority_ta": "மாவட்ட மருத்துவக் குழு, ராமநாதபுரம்",
+        "how_to_obtain_en": "Assessed at Govt Medical College Hospital, Ramanathapuram",
+        "how_to_obtain_ta": "ராமநாதபுரம் அரசு மருத்துவக் கல்லூரியில் மருத்துவ பரிசோதனை மூலம் பெறலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Aadhaar card copy",
+        "how_to_obtain_ta": "ஆதார் அட்டை நகல்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Bank Account Passbook (Joint account with Guardian if minor/intellectual disability)",
+        "document_name_ta": "வங்கிக் கணக்கு புத்தகம் (காப்பாளருடன் இணைந்த கணக்கு)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank",
+        "issuing_authority_ta": "வங்கி",
+        "how_to_obtain_en": "Bank account copy",
+        "how_to_obtain_ta": "வங்கி கணக்கு நகல்",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Medical Board Assessment at Govt Hospital",
+        "title_ta": "அரசு மருத்துவக் குழு பரிசோதனை",
+        "description_en": "Attend the Tuesday Medical Board camp at Ramanathapuram Govt Medical College Hospital for disability percentage assessment.",
+        "description_ta": "செவ்வாய்க்கிழமைகளில் ராமநாதபுரம் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் நடைபெறும் மருத்துவக் குழுவில் பரிசோதனை செய்யவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Submit Application at DDAWO Office",
+        "title_ta": "மாவட்ட மாற்றுத்திறனாளிகள் நல அலுவலகத்தில் விண்ணப்பிக்கவும்",
+        "description_en": "Submit application at District Differently Abled Welfare Office, Master Plan Complex, Ramanathapuram.",
+        "description_ta": "ஆட்சியர் பெருந்திட்ட வளாகத்தில் உள்ள மாற்றுத்திறனாளிகள் நல அலுவலகத்தில் சமர்ப்பிக்கவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Direct DBT Monthly Allowance",
+        "title_ta": "மாதாந்திர நிதி வரவு",
+        "description_en": "Monthly allowance of ₹2,000 credited directly to the account.",
+        "description_ta": "மாதந்தோறும் ₹2,000 பராமரிப்பு உதவித்தொகை வங்கிக்கு வந்து சேரும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "TN_KANAVU_ILLAM_015",
+    "slug": "kalaignar-kanavu-illam-thittam",
+    "official_name_en": "Kalaignar Kanavu Illam Thittam (Rural Housing Scheme)",
+    "name_ta": "கலைஞர் கனவு இல்லம் திட்டம் (கிராமப்புற கான்கிரீட் வீடுகள்)",
+    "short_description_en": "Government grant of ₹3,50,000 per unit to build safe, permanent concrete houses for rural hut-dwellers.",
+    "short_description_ta": "கிராமப்புற குடிசைகளை மாற்றி கான்கிரீட் வீடுகள் கட்டுவதற்காக ஒரு வீட்டிற்கு ₹3,50,000 அரசு மானியம்.",
+    "detailed_description_en": "Kalaignar Kanavu Illam is a transformative rural housing program aimed at creating a 'Hut-Free Tamil Nadu' by 2030. Each selected beneficiary living in a hut or dilapidated dwelling receives a unit grant of ₹3,50,000 to construct a 360 sq.ft permanent pucca concrete house with disaster-resilient roofing, sanitation toilet, and electricity connection.",
+    "detailed_description_ta": "2030-க்குள் குடிசைகளே இல்லாத தமிழ்நாட்டை உருவாக்கும் நோக்கில் நடைமுறைப்படுத்தப்படும் திட்டம். கிராமப்புற குடிசைவாசிகளுக்கு 360 சதுர அடியில் கான்கிரீட் கூரையுடன் கூடிய பாதுகாப்பான வீடு கட்ட தலா ₹3.50 லட்சம் மானியம் வழங்கப்படுகிறது.",
+    "category": "housing",
+    "subcategory": "rural_housing",
+    "department_id": "DEPT_DRDA_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Rural hut-dwellers and homeless poor families across Ramanathapuram",
+    "geographic_scope": "Ramanathapuram & Tamil Nadu",
+    "financial_benefit_amount": 350000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "one_time",
+    "financial_benefit_desc_en": "₹3,50,000 construction grant released in milestone-based stages (Basement, Lintel, Roof, Completion).",
+    "financial_benefit_desc_ta": "வீட்டின் கட்டுமான நிலைக்கு ஏற்ப (அடித்தளம், மேற்கூரை, முடிவு) ₹3,50,000 படிப்படியாக வழங்கப்படும்.",
+    "non_financial_benefit_en": "Free disaster-resilient building design, free cement at subsidized rates via Tamil Nadu Cements.",
+    "non_financial_benefit_ta": "புயல், மழைக்கு தாங்கும் கான்கிரீட் வீடுகள் மற்றும் அரசு மானிய சிமெண்ட் வசதி.",
+    "application_method": "both",
+    "official_application_url": "https://tnrd.tn.gov.in/",
+    "official_portal_url": "https://www.tn.gov.in/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Rural Development and Panchayat Raj Department, Tamil Nadu",
+    "source_url": "https://tnrd.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "area_type",
+        "operator": "eq",
+        "value": "rural",
+        "is_mandatory": true,
+        "description_en": "Must reside in a village panchayat / rural area",
+        "description_ta": "ஊராட்சி / கிராமப்புற பகுதியில் வசிப்பவராக இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "House Site Patta (Natham Patta in applicant's name)",
+        "document_name_ta": "வீட்டுமனைப் பட்டா (விண்ணப்பதாரர் பெயரிலான நத்தம் பட்டா)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department (Tahsildar)",
+        "issuing_authority_ta": "வருவாய்த்துறை (வட்டாட்சியர்)",
+        "how_to_obtain_en": "Registered Patta for the house site",
+        "how_to_obtain_ta": "சொந்த வீட்டுமனை பட்டா",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Photograph of Existing Hut / Katcha House with Geotag",
+        "document_name_ta": "தற்போதுள்ள குடிசை வீட்டின் புவிக்குறியீட்டு (GPS) புகைப்படம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Panchayat Secretary",
+        "issuing_authority_ta": "ஊராட்சி செயலாளர்",
+        "how_to_obtain_en": "Captured by Panchayat Secretary during survey",
+        "how_to_obtain_ta": "ஊராட்சி செயலரால் கள ஆய்வில் எடுக்கப்படும்",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Smart Ration Card & Aadhaar Card",
+        "document_name_ta": "ஸ்மார்ட் குடும்ப அட்டை மற்றும் ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "Civil Supplies / UIDAI",
+        "issuing_authority_ta": "உணவுப்பொருள் வழங்கல் / UIDAI",
+        "how_to_obtain_en": "Copies of Smart Card and Aadhaar",
+        "how_to_obtain_ta": "குடும்ப அட்டை மற்றும் ஆதார் நகல்கள்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Bank Account Passbook",
+        "document_name_ta": "வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank",
+        "issuing_authority_ta": "வங்கி",
+        "how_to_obtain_en": "Bank account for stage payments",
+        "how_to_obtain_ta": "கட்டுமான நிதி வரவுக்கான வங்கிக் கணக்கு",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Verification under Rural Hut Survey",
+        "title_ta": "கிராமப்புற குடிசை கணக்கெடுப்பில் பெயர் சரிபார்ப்பு",
+        "description_en": "Check your inclusion in the official Rural Hut Survey conducted by the Panchayat Secretary.",
+        "description_ta": "ஊராட்சி செயலாளரால் நடத்தப்பட்ட குடிசை கணக்கெடுப்பு பட்டியலில் பெயர் உள்ளதா என சரிபார்க்கவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Administrative Sanction by Block Development Officer (BDO)",
+        "title_ta": "வட்டார வளர்ச்சி அலுவலர் (BDO) நிர்வாக அனுமதி",
+        "description_en": "BDO issues the house work order with GPS coordinates and stage payment plan.",
+        "description_ta": "வட்டார வளர்ச்சி அலுவலர் வீட்டு கட்டுமான பணி ஆணையை வழங்குவார்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Construction & Stage-wise DBT Disbursements",
+        "title_ta": "கட்டுமானம் மற்றும் நிலைவாரியான நிதி விடுவிப்பு",
+        "description_en": "Funds deposited directly at Foundation, Lintel, Roof cast, and Final painting milestones.",
+        "description_ta": "அடித்தளம், ஜன்னல் மட்டம், கூரை மற்றும் இறுதி நிலைகளுக்கு ஏற்ப வங்கி கணக்கில் பணம் விடுவிக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "TN_UYEGP_016",
+    "slug": "unemployed-youth-employment-generation-programme",
+    "official_name_en": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "name_ta": "வேலையில்லா இளைஞர்களுக்கான வேலைவாய்ப்பு உருவாக்கும் திட்டம் (UYEGP)",
+    "short_description_en": "25% government subsidy (up to ₹1.25 Lakhs) for bank loans to establish manufacturing, service, or business ventures.",
+    "short_description_ta": "சுயதொழில் தொடங்குவதற்காக பெறப்படும் வங்கிக் கடனுக்கு 25% அரசு மானியம் (அதிகபட்சம் ₹1.25 லட்சம் வரை).",
+    "detailed_description_en": "UYEGP is designed to mitigate rural and urban unemployment by providing financial subsidy and entrepreneurship training to educated youth. Projects up to ₹15 lakhs for manufacturing, ₹5 lakhs for service, and ₹5 lakhs for business are supported with 25% government subsidy through District Industries Centre (DIC) Ramanathapuram.",
+    "detailed_description_ta": "படித்த வேலையில்லா இளைஞர்கள் சொந்தமாக தொழில் தொடங்க மாவட்ட தொழில் மையம் (DIC) மூலம் வழங்கப்படும் திட்டம். உற்பத்தி தொழில்களுக்கு ₹15 லட்சம் வரையிலும், சேவை மற்றும் வணிக தொழில்களுக்கு ₹5 லட்சம் வரையிலும் வங்கிக் கடன் பெற்று 25% அரசு மானியம் பெறலாம்.",
+    "category": "employment",
+    "subcategory": "small_business",
+    "department_id": "DEPT_DIC_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Educated unemployed youth (8th standard pass minimum) in Ramanathapuram",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 125000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "one_time",
+    "financial_benefit_desc_en": "25% government subsidy up to ₹1,25,000 on approved bank loans.",
+    "financial_benefit_desc_ta": "அங்கீகரிக்கப்பட்ட வங்கி கடனுக்கு 25% அரசு மானியம் (அதிகபட்சம் ₹1,25,000).",
+    "non_financial_benefit_en": "Free 7-day Entrepreneurship Development Programme (EDP) training by EDI-TN.",
+    "non_financial_benefit_ta": "7 நாட்கள் இலவச தொழில்முனைவோர் பயிற்சி (EDP).",
+    "application_method": "online",
+    "official_application_url": "https://www.msmeonline.tn.gov.in/uyegp/",
+    "official_portal_url": "https://ramanathapuram.nic.in/services/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "District Industries Centre (DIC), Ramanathapuram",
+    "source_url": "https://www.msmeonline.tn.gov.in/uyegp/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "min_age",
+        "operator": "gte",
+        "value": "18",
+        "is_mandatory": true,
+        "description_en": "Applicant must be at least 18 years of age",
+        "description_ta": "விண்ணப்பதாரருக்கு குறைந்தபட்சம் 18 வயது நிரம்பியிருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "max_age",
+        "operator": "lte",
+        "value": "45",
+        "is_mandatory": true,
+        "description_en": "Age must not exceed 45 (for BC/MBC/SC/ST/Women/Differently Abled; 35 for General)",
+        "description_ta": "அதிகபட்ச வயது 45-க்குள் இருக்க வேண்டும் (பொதுப்பிரிவினருக்கு 35)"
+      },
+      {
+        "rule_key": "max_annual_income",
+        "operator": "lte",
+        "value": "500000",
+        "is_mandatory": true,
+        "description_en": "Family annual income must not exceed ₹5,00,000",
+        "description_ta": "குடும்ப ஆண்டு வருமானம் ₹5,00,000-க்குள் இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Educational Qualification Certificate (8th Pass minimum / Marksheet)",
+        "document_name_ta": "கல்வித் தகுதி சான்றிதழ் (குறைந்தபட்சம் 8-ஆம் வகுப்பு தேர்ச்சி / மதிப்பெண் சான்று)",
+        "is_mandatory": true,
+        "issuing_authority_en": "School / Board of Education",
+        "issuing_authority_ta": "பள்ளி / தேர்வு வாரியம்",
+        "how_to_obtain_en": "School Transfer Certificate or 10th marksheet",
+        "how_to_obtain_ta": "பள்ளி மாற்றுச் சான்றிதழ் அல்லது மதிப்பெண் அட்டை",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Project Profile / Business Quotation",
+        "document_name_ta": "தொழில் திட்ட அறிக்கை / இயந்திர விலைப்பட்டியல்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Applicant / Machinery Supplier",
+        "issuing_authority_ta": "விண்ணப்பதாரர் / இயந்திர விற்பனையாளர்",
+        "how_to_obtain_en": "Estimated cost of machines and working capital",
+        "how_to_obtain_ta": "தொழில் திட்ட மதிப்பீடு மற்றும் விலைப்பட்டியல்",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Community and Nativity Certificate",
+        "document_name_ta": "சாதி மற்றும் இருப்பிடச் சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department (e-Sevai)",
+        "issuing_authority_ta": "வருவாய்த்துறை (இ-சேவை)",
+        "how_to_obtain_en": "Obtained from e-Sevai portal",
+        "how_to_obtain_ta": "இ-சேவை தளம் மூலம் பெறலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Aadhaar Card",
+        "document_name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Copy of Aadhaar",
+        "how_to_obtain_ta": "ஆதார் அட்டை நகல்",
+        "digital_availability": "online"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Apply Online on MSME Portal",
+        "title_ta": "MSME தளத்தில் ஆன்லைனில் விண்ணப்பிக்கவும்",
+        "description_en": "Fill application on msmeonline.tn.gov.in/uyegp and upload project report.",
+        "description_ta": "msmeonline.tn.gov.in/uyegp தளத்தில் விவரங்களை பூர்த்தி செய்து திட்ட அறிக்கையை பதிவேற்றவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Interview by District Task Force Committee (DTFC)",
+        "title_ta": "மாவட்ட அளவிலான தேர்வுக் குழு நேர்காணல்",
+        "description_en": "Attend interview at Ramanathapuram District Collectorate / DIC chaired by General Manager DIC.",
+        "description_ta": "ராமநாதபுரம் மாவட்ட தொழில் மையத்தில் நடைபெறும் நேர்காணலில் கலந்துகொள்ளவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Bank Loan Sanction & 7-day EDP Training",
+        "title_ta": "வங்கி கடன் ஒப்புதல் & 7 நாள் தொழில்முனைவோர் பயிற்சி",
+        "description_en": "Recommended application sent to chosen bank branch; undergo mandatory EDI training.",
+        "description_ta": "வங்கி கடன் ஒப்புதல் அளித்தவுடன் தொழில்முனைவோர் பயிற்சியில் பங்கேற்க வேண்டும்."
+      },
+      {
+        "step_number": 4,
+        "title_en": "Release of 25% Capital Subsidy",
+        "title_ta": "25% அரசு மானிய வரவு",
+        "description_en": "Government subsidy credited into beneficiary's loan TDR account.",
+        "description_ta": "அரசு மானியம் வங்கி கடன் கணக்கில் வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "TN_TNPDS_SMARTCARD_018",
+    "slug": "tamil-nadu-smart-ration-card-services",
+    "official_name_en": "Tamil Nadu Smart Family Card (TNPDS Electronic Card Services)",
+    "name_ta": "தமிழ்நாடு மின்னணு குடும்ப அட்டை (ரேஷன் கார்டு சேவைகள்)",
+    "short_description_en": "Essential digital identification card providing subsidized food commodities and acting as master gateway for all state welfare benefits.",
+    "short_description_ta": "நியாயவிலைக் கடைகளில் அத்தியாவசியப் பொருட்களைப் பெறவும் அனைத்து அரசு நலத்திட்டங்களுக்கும் அடிப்படை அடையாள ஆவணம்.",
+    "detailed_description_en": "The TNPDS Smart Card serves as the primary entitlement and address document in Tamil Nadu. Cardholders receive subsidized rice, sugar, dhal, and cooking oil at local Fair Price Shops. Online citizen services on the portal allow applying for new cards, member addition/deletion, head of family change, address updates, and cylinder count modifications.",
+    "detailed_description_ta": "தமிழ்நாடு உணவுப்பொருள் வழங்கல் துறையின் கீழ் வழங்கப்படும் மின்னணு குடும்ப அட்டை. நியாயவிலைக் கடைகளில் அத்தியாவசியப் பொருட்கள் வாங்குவதற்கும், மகளிர் உரிமைத் திட்டம் போன்ற நலத்திட்டங்களை பெறுவதற்கும் இது முதன்மை ஆவணமாகும். புதிய அட்டை, உறுப்பினர் சேர்த்தல்/நீக்கல் ஆகியவற்றை இணையவழியில் மேற்கொள்ளலாம்.",
+    "category": "esevai",
+    "subcategory": "public_distribution",
+    "department_id": "DEPT_TALUK_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "All resident households in Tamil Nadu",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 0.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "monthly",
+    "financial_benefit_desc_en": "Highly subsidized food grains: Free Rice (NFSA/State), Toor Dhal at ₹30/kg, Palm oil at ₹25/packet, Sugar at ₹25/kg.",
+    "financial_benefit_desc_ta": "இலவச அரிசி, குறைந்த விலையில் துவரம் பருப்பு, பாமாயில் மற்றும் சர்க்கரை.",
+    "non_financial_benefit_en": "Universal household identification proof for education, pensions, housing, and disaster assistance.",
+    "non_financial_benefit_ta": "அனைத்து அரசு நலத்திட்டங்களுக்கும் குடும்பத்தின் முதன்மை அடையாள ஆவணம்.",
+    "application_method": "online",
+    "official_application_url": "https://www.tnpds.gov.in/",
+    "official_portal_url": "https://www.tnpds.gov.in/",
+    "application_fees": "Free online application / Card printing ₹20-60",
+    "source_name": "Civil Supplies and Consumer Protection Department, Tamil Nadu",
+    "source_url": "https://www.tnpds.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "district_required",
+        "operator": "eq",
+        "value": "Ramanathapuram",
+        "is_mandatory": false,
+        "description_en": "Resident family of Tamil Nadu / Ramanathapuram",
+        "description_ta": "தமிழ்நாடு / ராமநாதபுரம் மாவட்டத்தில் வசிக்கும் குடும்பம்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Aadhaar Card of all family members",
+        "document_name_ta": "குடும்ப உறுப்பினர்கள் அனைவரின் ஆதார் அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "UIDAI",
+        "issuing_authority_ta": "UIDAI",
+        "how_to_obtain_en": "Mandatory Aadhaar linkage for all members",
+        "how_to_obtain_ta": "அனைத்து உறுப்பினர்களுக்கும் ஆதார் கட்டாயம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Address Proof (Electricity Bill / Property Tax / Rental Agreement)",
+        "document_name_ta": "முகவரிச் சான்று (மின் ரசீது / சொத்து வரி / வாடகை ஒப்பந்தம்)",
+        "is_mandatory": true,
+        "issuing_authority_en": "TANGEDCO / Municipality / Panchayat",
+        "issuing_authority_ta": "மின்வாரியம் / நகராட்சி / ஊராட்சி",
+        "how_to_obtain_en": "Current residence address proof",
+        "how_to_obtain_ta": "வசிக்கும் இடத்திற்கான முகவரி ஆவணம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "LPG Gas Cylinder Connection Receipt / No-Cylinder Certificate",
+        "document_name_ta": "சமையல் எரிவாயு இணைப்பு ரசீது / சிலிண்டர் இல்லை சான்று",
+        "is_mandatory": true,
+        "issuing_authority_en": "Oil Marketing Company (IOCL / BPCL / HPCL)",
+        "issuing_authority_ta": "எரிவாயு ஏஜென்சி",
+        "how_to_obtain_en": "Gas consumer card or booking receipt",
+        "how_to_obtain_ta": "எரிவாயு நுகர்வோர் அட்டை அல்லது ரசீது",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Apply on TNPDS Citizen Portal",
+        "title_ta": "TNPDS தளத்தில் ஆன்லைனில் விண்ணப்பிக்கவும்",
+        "description_en": "Go to tnpds.gov.in -> Apply New Smart Card and fill family members and address.",
+        "description_ta": "tnpds.gov.in தளத்தில் புதிய குடும்ப அட்டை விண்ணப்பிக்கவும் பகுதியில் சென்று விவரங்களை உள்ளிடவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Field Verification by Taluk Supply Officer (TSO)",
+        "title_ta": "வட்ட வழங்கல் அலுவலர் (TSO) கள ஆய்வு",
+        "description_en": "Revenue Inspector verifies residence and ensures no duplicate card exists.",
+        "description_ta": "வருவாய் ஆய்வாளர் வசிப்பிடத்தை சரிபார்த்து இருமுறை பதிவு இல்லை என்பதை உறுதி செய்வார்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Card Approval & Delivery",
+        "title_ta": "அட்டை ஒப்புதல் மற்றும் பெறுதல்",
+        "description_en": "Approved smart card printed and delivered to applicant or collected at local e-Sevai / Taluk office.",
+        "description_ta": "அட்டை அச்சிடப்பட்டு தபால் மூலமாகவோ அல்லது தாலுகா அலுவலகத்திலோ பெற்றுக்கொள்ளலாம்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_MUNDU_CHILLI_020",
+    "slug": "ramnad-mundu-chilli-gi-cluster-scheme",
+    "official_name_en": "Ramanathapuram Mundu Chilli GI Crop Cluster & Processing Assistance",
+    "name_ta": "ராமநாதபுரம் முண்டு மிளகாய் புவிசார் குறியீடு சிறப்பு மேம்பாட்டுத் திட்டம்",
+    "short_description_en": "Special capital and marketing support for cultivation, solar drying yards, and cold storage of GI-tagged Ramnad Mundu Chilli.",
+    "short_description_ta": "புவிசார் குறியீடு பெற்ற ராமநாதபுரம் முண்டு மிளகாய் சாகுபடி, சூரிய உலர்த்தி மற்றும் குளிர்பதன சேமிப்பிற்கு சிறப்பு மானியம்.",
+    "detailed_description_en": "Ramnad Mundu Chilli (GI Tagged) is renowned for its round berry-like shape, thick skin, deep red color, and moderate pungent aroma adapted to drought-hit saline soil. The Department of Agricultural Marketing and Agri Business provides 50% capital subsidies for solar tunnel dryers, drying yards, cleaning/grading machinery, and FPO export infrastructure across Kamuthi, Mudukulathur, Paramakudi, Kadaladi, and Ramanathapuram blocks.",
+    "detailed_description_ta": "ராமநாதபுரம் மாவட்டத்தின் பிரசித்தி பெற்ற முண்டு மிளகாய்க்கு புவிசார் குறியீடு (GI Tag) கிடைத்துள்ளது. மிளகாய் சாகுபடி செய்யும் விவசாயிகள் மற்றும் உழவர் உற்பத்தியாளர் நிறுவனங்களுக்கு (FPO) சோலார் உலர்களம் அமைக்கவும், தரம் பிரிக்கும் இயந்திரங்கள் மற்றும் குளிர்பதன கிடங்கு அமைக்கவும் 50% மானியம் வழங்கப்படுகிறது.",
+    "category": "agriculture",
+    "subcategory": "crop_promotion",
+    "department_id": "DEPT_AGRI_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "Chilli cultivating farmers and FPOs in Ramanathapuram district",
+    "geographic_scope": "Ramanathapuram District",
+    "financial_benefit_amount": 150000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "one_time",
+    "financial_benefit_desc_en": "50% capital subsidy (up to ₹1,50,000 for solar drying units; up to ₹10 lakhs for FPO grading clusters).",
+    "financial_benefit_desc_ta": "சோலார் உலர்களம் அமைக்க 50% மானியம் (அதிகபட்சம் ₹1,50,000) மற்றும் FPO-க்களுக்கு சிறப்பு நிதி.",
+    "non_financial_benefit_en": "GI brand marketing, direct buyer-seller meets, export linkage to Southeast Asia and Gulf markets.",
+    "non_financial_benefit_ta": "புவிசார் குறியீடு மூலமான நேரடி ஏற்றுமதி மற்றும் நியாயமான சந்தை விலை.",
+    "application_method": "both",
+    "official_application_url": "https://business.agrimark.tn.gov.in/",
+    "official_portal_url": "https://ramanathapuram.nic.in/department/agriculture-department/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Department of Agricultural Marketing and Agri Business, Ramanathapuram",
+    "source_url": "https://ramanathapuram.nic.in/department/agriculture-department/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "occupation",
+        "operator": "eq",
+        "value": "farmer",
+        "is_mandatory": true,
+        "description_en": "Must be an agricultural farmer or member of a Farmer Producer Company (FPC)",
+        "description_ta": "விவசாயியாக அல்லது உழவர் உற்பத்தியாளர் நிறுவன உறுப்பினராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "district_required",
+        "operator": "eq",
+        "value": "Ramanathapuram",
+        "is_mandatory": true,
+        "description_en": "Land must be located in Ramanathapuram district",
+        "description_ta": "விவசாய நிலம் ராமநாதபுரம் மாவட்டத்திற்குள் இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Land Patta / Chitta in Ramanathapuram District",
+        "document_name_ta": "ராமநாதபுரம் மாவட்ட நிலப் பட்டா / சிட்டா",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department",
+        "issuing_authority_ta": "வருவாய்த்துறை",
+        "how_to_obtain_en": "Tamil Nilam portal",
+        "how_to_obtain_ta": "தமிழ் நிலம் தளம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "VAO Adangal showing Mundu Chilli Cultivation",
+        "document_name_ta": "முண்டு மிளகாய் சாகுபடி செய்ததற்கான VAO அடங்கல்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Village Administrative Officer",
+        "issuing_authority_ta": "கிராம நிர்வாக அலுவலர்",
+        "how_to_obtain_en": "Issued by village VAO",
+        "how_to_obtain_ta": "கிராம நிர்வாக அலுவலரிடம் பெறலாம்",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Quotations for Solar Drying Unit / Machinery",
+        "document_name_ta": "சோலார் உலர்த்தி / இயந்திர விலைப்பட்டியல்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Approved Equipment Manufacturer",
+        "issuing_authority_ta": "அங்கீகரிக்கப்பட்ட விற்பனையாளர்",
+        "how_to_obtain_en": "From certified manufacturer",
+        "how_to_obtain_ta": "உற்பத்தியாளரிடமிருந்து பெற வேண்டும்",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Consult Agri-Marketing Deputy Director at Collectorate",
+        "title_ta": "வேளாண் வணிக துணை இயக்குநர் அலுவலகத்தை அணுகவும்",
+        "description_en": "Submit application to Deputy Director of Agri Marketing at Collectorate Master Plan Complex.",
+        "description_ta": "ஆட்சியர் பெருந்திட்ட வளாகத்தில் உள்ள வேளாண் வணிக துணை இயக்குநரிடம் விண்ணப்பிக்கவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Site Inspection & Sanction Order",
+        "title_ta": "கள ஆய்வு மற்றும் அனுமதி ஆணை",
+        "description_en": "Agricultural Marketing Engineer conducts site suitability inspection and issues sanction order.",
+        "description_ta": "பொறியாளர் நிலத்தை ஆய்வு செய்த பின் அனுமதி ஆணை வழங்குவார்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Installation and 50% Subsidy Credit",
+        "title_ta": "அமைத்தல் மற்றும் 50% மானிய வரவு",
+        "description_en": "Upon completion of solar dryer or processing unit, 50% subsidy is deposited into bank account.",
+        "description_ta": "உலர்த்தி அமைக்கப்பட்ட பின் 50% மானியம் வங்கி கணக்கில் நேரடியாக வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram"
+    ]
+  },
+  {
+    "id": "TN_POST_MATRIC_SC_ST_004",
+    "slug": "tamil-nadu-post-matric-sc-st-scholarship",
+    "official_name_en": "Post-Matric Scholarship Scheme for SC / ST / SCC Students",
+    "name_ta": "ஆதிதிராவிடர் மற்றும் பழங்குடியினர் போஸ்ட்-மெட்ரிக் கல்வி உதவித்தொகை திட்டம்",
+    "short_description_en": "Complete tuition fee waiver, mandatory exam fees, and monthly maintenance allowance for SC/ST students pursuing college, polytechnic, and university education in Tamil Nadu.",
+    "short_description_ta": "கல்லூரி, பாலிடெக்னிக் மற்றும் பல்கலைக்கழகங்களில் பயிலும் ஆதிதிராவிடர், பழங்குடியினர் மாணவர்களுக்கு முழு கல்விக் கட்டண விலக்கு மற்றும் மாதாந்திர பராமரிப்பு உதவித்தொகை.",
+    "detailed_description_en": "Under this state and central shared scheme, 100% compulsory non-refundable fees are paid directly to the educational institution. In addition, students receive maintenance allowance up to ₹1,200/month (Day scholars) or ₹1,500/month (Hostellers). Eligible for SC, ST, and SC converted Christians with family annual income up to ₹2.5 Lakhs.",
+    "detailed_description_ta": "இத்திட்டத்தின் கீழ் கல்லூரி மற்றும் தொழிற்கல்வி பயிலும் ஆதிதிராவிடர் மற்றும் பழங்குடியினர் மாணவர்களின் முழுக் கல்விக் கட்டணம் அரசால் கல்லூரிகளுக்கு செலுத்தப்படும். மேலும் விடுதியில் தங்கிப் படிக்கும் மாணவர்களுக்கு மாதம் ₹1,500 வரையிலும், வீட்டில் இருந்து செல்லும் மாணவர்களுக்கு மாதம் ₹1,200 வரையிலும் பராமரிப்பு உதவித்தொகை வழங்கப்படுகிறது.",
+    "category": "education",
+    "subcategory": "higher_education_scholarship",
+    "department_id": "DEPT_COLLECTORATE_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "College Students, SC Students, ST Students, Higher Education, Scholarship",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 15000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "annual",
+    "financial_benefit_desc_en": "100% Tuition fee waiver + monthly maintenance allowance up to ₹15,000 per year.",
+    "financial_benefit_desc_ta": "100% கல்விக் கட்டண முழு விலக்கு மற்றும் ஆண்டுக்கு சுமார் ₹15,000 வரை நேரடி பராமரிப்பு உதவித்தொகை.",
+    "non_financial_benefit_en": "Free hostel accommodation in Adi Dravidar welfare hostels.",
+    "non_financial_benefit_ta": "ஆதிதிராவிடர் நல விடுதிகளில் இலவச தங்குமிடம் மற்றும் உணவு வசதி.",
+    "application_method": "online",
+    "official_application_url": "https://escholarship.tn.gov.in/",
+    "official_portal_url": "https://escholarship.tn.gov.in/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Adi Dravidar and Tribal Welfare Department, Government of Tamil Nadu",
+    "source_url": "https://escholarship.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "is_student",
+        "operator": "==",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be an enrolled student in an accredited college or polytechnic",
+        "description_ta": "அங்கீகரிக்கப்பட்ட கல்லூரி அல்லது பாலிடெக்னிக்கில் பயிலும் மாணவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "community",
+        "operator": "in",
+        "value": "SC,ST",
+        "is_mandatory": true,
+        "description_en": "Must belong to SC or ST community",
+        "description_ta": "ஆதிதிராவிடர் (SC) அல்லது பழங்குடியினர் (ST) சமூகத்தை சேர்ந்தவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "annual_income",
+        "operator": "<=",
+        "value": "250000",
+        "is_mandatory": true,
+        "description_en": "Annual family income must not exceed ₹2.5 Lakhs",
+        "description_ta": "குடும்ப ஆண்டு வருமானம் ₹2.5 லட்சத்திற்கு மிகாமல் இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Community Certificate (SC/ST)",
+        "document_name_ta": "சாதிச் சான்றிதழ் (SC/ST)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department (Tahsildar)",
+        "issuing_authority_ta": "வருவாய்த் துறை (வட்டாட்சியர்)",
+        "how_to_obtain_en": "Apply online at TN e-Sevai centre",
+        "how_to_obtain_ta": "இ-சேவை மையம் மூலம் விண்ணப்பிக்கலாம்",
+        "digital_availability": "esevai"
+      },
+      {
+        "document_name_en": "Income Certificate (< ₹2.5 Lakhs)",
+        "document_name_ta": "வருமானச் சான்றிதழ் (ஆண்டுக்கு ₹2.5 லட்சத்திற்குள்)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department",
+        "issuing_authority_ta": "வருவாய்த் துறை",
+        "how_to_obtain_en": "From e-Sevai",
+        "how_to_obtain_ta": "இ-சேவை மையம்",
+        "digital_availability": "esevai"
+      },
+      {
+        "document_name_en": "College Bonafide Certificate & Fee Receipt",
+        "document_name_ta": "கல்லூரி போனாஃபைடு சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "College / Institute Office",
+        "issuing_authority_ta": "கல்லூரி நிர்வாகம்",
+        "how_to_obtain_en": "From College Principal",
+        "how_to_obtain_ta": "கல்லூரி முதல்வர் அலுவலகம்",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Student Bank Passbook (Aadhaar linked)",
+        "document_name_ta": "ஆதார் இணைக்கப்பட்ட மாணவர் வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank Branch",
+        "issuing_authority_ta": "வங்கி கிளை",
+        "how_to_obtain_en": "From Bank",
+        "how_to_obtain_ta": "வங்கி",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Obtain Bonafide and Certificates",
+        "title_ta": "ஆவணங்களை தயார் செய்தல்",
+        "description_en": "Get SC/ST Community and Income certificates from e-Sevai and Bonafide from college.",
+        "description_ta": "இ-சேவை மையத்தில் சாதி மற்றும் வருமானச் சான்றிதழ், கல்லூரியில் போனாஃபைடு சான்றிதழ் பெறவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Apply on e-Scholarship Portal",
+        "title_ta": "இ-ஸ்காலர்ஷிப் தளத்தில் விண்ணப்பித்தல்",
+        "description_en": "Submit application via college nodal officer on https://escholarship.tn.gov.in/",
+        "description_ta": "கல்லூரி உதவித்தொகை ஒருங்கிணைப்பாளர் மூலம் இணையதளத்தில் விண்ணப்பிக்கவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Sanction and Direct Credit",
+        "title_ta": "அங்கீகாரம் & நிதி வரவு",
+        "description_en": "Fees paid to institution and maintenance credited to student Aadhaar-linked bank account.",
+        "description_ta": "கல்விக் கட்டணம் கல்லூரிக்கும், பராமரிப்புத் தொகை மாணவர் வங்கிக் கணக்கிற்கும் வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_POST_MATRIC_BC_MBC_005",
+    "slug": "tamil-nadu-bc-mbc-post-matric-scholarship",
+    "official_name_en": "BC / MBC / DNC Post-Matric Higher Education Scholarship Scheme",
+    "name_ta": "பிற்படுத்தப்பட்டோர், மிகவும் பிற்படுத்தப்பட்டோர் போஸ்ட்-மெட்ரிக் கல்வி உதவித்தொகை",
+    "short_description_en": "Tuition fee concession, special fees, and examination fee reimbursement for BC, MBC, and DNC students pursuing polytechnic, degree, and postgraduate education.",
+    "short_description_ta": "கலை, அறிவியல், பாலிடெக்னிக் மற்றும் தொழிற்கல்வி பயிலும் BC, MBC, DNC மாணவர்களுக்கு கல்விக் கட்டணம், தேர்வுக் கட்டணம் மற்றும் உதவித்தொகை.",
+    "detailed_description_en": "Government reimburses tuition and non-refundable fees for BC, MBC, and Denotified Communities (DNC) students whose parental annual income does not exceed ₹2.5 Lakhs.",
+    "detailed_description_ta": "குடும்ப ஆண்டு வருமானம் ₹2.5 லட்சத்திற்கு மிகாமல் உள்ள பிற்படுத்தப்பட்டோர் (BC), மிகவும் பிற்படுத்தப்பட்டோர் (MBC), சீர்மரபினர் (DNC) மாணவர்களுக்கு கல்விக் கட்டணம் மற்றும் தேர்வுக் கட்டணச் சலுகை வழங்கப்படுகிறது.",
+    "category": "education",
+    "subcategory": "higher_education_scholarship",
+    "department_id": "DEPT_COLLECTORATE_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "College Students, BC Students, MBC Students, DNC Students, Higher Education, Scholarship",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 8000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "annual",
+    "financial_benefit_desc_en": "Tuition and exam fee reimbursement plus annual maintenance allowance up to ₹8,000.",
+    "financial_benefit_desc_ta": "கல்விக் கட்டணம் மற்றும் தேர்வுக் கட்டண சலுகை ஆண்டுக்கு ₹8,000 வரை.",
+    "non_financial_benefit_en": "BC/MBC hostel boarding priority.",
+    "non_financial_benefit_ta": "பிற்படுத்தப்பட்டோர் நல விடுதிகளில் தங்கும் வசதி.",
+    "application_method": "online",
+    "official_application_url": "https://escholarship.tn.gov.in/",
+    "official_portal_url": "https://escholarship.tn.gov.in/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "BC, MBC and Minorities Welfare Department, Tamil Nadu",
+    "source_url": "https://escholarship.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "is_student",
+        "operator": "==",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be an enrolled student in recognized college or polytechnic",
+        "description_ta": "அங்கீகரிக்கப்பட்ட கல்லூரி அல்லது பாலிடெக்னிக்கில் பயிலும் மாணவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "community",
+        "operator": "in",
+        "value": "BC,MBC,DNC",
+        "is_mandatory": true,
+        "description_en": "Must belong to BC, MBC, or DNC community",
+        "description_ta": "BC, MBC அல்லது சீர்மரபினர் (DNC) சமூகத்தை சேர்ந்தவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "annual_income",
+        "operator": "<=",
+        "value": "250000",
+        "is_mandatory": true,
+        "description_en": "Family annual income must not exceed ₹2.5 Lakhs",
+        "description_ta": "குடும்ப ஆண்டு வருமானம் ₹2.5 லட்சத்திற்குள் இருக்க வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "Community Certificate (BC/MBC/DNC)",
+        "document_name_ta": "சாதிச் சான்றிதழ் (BC/MBC/DNC)",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department",
+        "issuing_authority_ta": "வருவாய்த் துறை",
+        "how_to_obtain_en": "e-Sevai portal",
+        "how_to_obtain_ta": "இ-சேவை தளம்",
+        "digital_availability": "esevai"
+      },
+      {
+        "document_name_en": "Income Certificate (< ₹2.5 Lakhs)",
+        "document_name_ta": "வருமானச் சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department",
+        "issuing_authority_ta": "வருவாய்த் துறை",
+        "how_to_obtain_en": "e-Sevai centre",
+        "how_to_obtain_ta": "இ-சேவை மையம்",
+        "digital_availability": "esevai"
+      },
+      {
+        "document_name_en": "College Bonafide Certificate",
+        "document_name_ta": "கல்லூரி போனாஃபைடு சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "College Office",
+        "issuing_authority_ta": "கல்லூரி அலுவலகம்",
+        "how_to_obtain_en": "From Institute",
+        "how_to_obtain_ta": "கல்லூரி",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Collect Certificates",
+        "title_ta": "சான்றிதழ்களை பெறுதல்",
+        "description_en": "Get BC/MBC Community certificate and Income certificate from e-Sevai.",
+        "description_ta": "இ-சேவை மையத்தில் சாதி மற்றும் வருமானச் சான்றிதழ் பெறவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Submit via College",
+        "title_ta": "கல்லூரி மூலம் விண்ணப்பித்தல்",
+        "description_en": "Submit application through the college scholarship desk on the e-scholarship portal.",
+        "description_ta": "கல்லூரி அலுவலகம் மூலம் தமிழ்நாடு இ-ஸ்காலர்ஷிப் தளத்தில் விண்ணப்பிக்கவும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_FIRST_GRADUATE_CONCESSION_006",
+    "slug": "first-generation-graduate-tuition-concession",
+    "official_name_en": "First Generation Graduate Tuition Fee Concession Scheme",
+    "name_ta": "முதல் தலைமுறை பட்டதாரி கல்விக் கட்டணச் சலுகைத் திட்டம்",
+    "short_description_en": "Complete tuition fee exemption for students who are the first in their family to enter higher professional degree education (Engineering, Medicine, Agriculture, etc.).",
+    "short_description_ta": "குடும்பத்தில் எவரும் பட்டதாரி இல்லாத முதல் தலைமுறை மாணவர்களுக்கு பொறியியல், மருத்துவம் மற்றும் தொழிற்கல்வி படிப்புகளில் ஆண்டுதோறும் முழு கல்விக் கட்டண விலக்கு சலுகை.",
+    "detailed_description_en": "Provides 100% tuition fee waiver for first generation graduates joining professional courses through single window counseling (TNEA/TN Medical). Government pays ₹25,000/yr for Government seats and up to ₹50,000/yr for Anna University self-financing seats throughout the course duration.",
+    "detailed_description_ta": "குடும்பத்தின் முதல் பட்டதாரி மாணவருக்கு ஒற்றைச் சாளர கலந்தாய்வு (TNEA/Medical) மூலம் சேரும் தொழிற்கல்வி படிப்புகளில் கல்விக் கட்டணம் ஆண்டுக்கு ₹25,000 முதல் ₹50,000 வரை அரசு நேரடியாக கல்லூரிக்கு செலுத்தும்.",
+    "category": "education",
+    "subcategory": "tuition_fee_waiver",
+    "department_id": "DEPT_COLLECTORATE_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "College Students, First Graduate Students, Engineering Students, Medical Students, Higher Education, Scholarship",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 25000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "annual",
+    "financial_benefit_desc_en": "Full tuition fee waiver up to ₹25,000 to ₹50,000 per year directly paid to college.",
+    "financial_benefit_desc_ta": "பொறியியல்/மருத்துவக் கல்லூரி கல்விக் கட்டணம் ஆண்டுக்கு ₹25,000 முதல் ₹50,000 வரை முழுமையாக அரசு ஏற்கும்.",
+    "non_financial_benefit_en": "Priority admission counseling benefits.",
+    "non_financial_benefit_ta": "கலந்தாய்வு கட்டண சலுகைகள்.",
+    "application_method": "esevai",
+    "official_application_url": "https://www.tnesevai.tn.gov.in/citizen/",
+    "official_portal_url": "https://www.tnesevai.tn.gov.in/citizen/",
+    "application_fees": "₹60 for Certificate",
+    "source_name": "Directorate of Technical Education (DOTE) & Revenue Department, Tamil Nadu",
+    "source_url": "https://www.tnesevai.tn.gov.in/citizen/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "is_student",
+        "operator": "==",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be pursuing an undergraduate professional degree",
+        "description_ta": "இளங்கலை பட்டப்படிப்பில் சேரும் மாணவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "is_first_graduate",
+        "operator": "==",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "No other person in the family (parents, siblings) must be a graduate",
+        "description_ta": "குடும்பத்தில் பெற்றோர் அல்லது உடன் பிறந்தவர்கள் எவரும் பட்டதாரியாக இருக்கக் கூடாது"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "First Graduate Certificate",
+        "document_name_ta": "முதல் தலைமுறை பட்டதாரி சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Revenue Department (Tahsildar)",
+        "issuing_authority_ta": "வருவாய்த் துறை (வட்டாட்சியர்)",
+        "how_to_obtain_en": "Apply at e-Sevai centre with family educational declarations",
+        "how_to_obtain_ta": "இ-சேவை மையத்தில் குடும்ப உறுப்பினர்களின் கல்வி பிரமாணப் பத்திரத்துடன் விண்ணப்பிக்கவும்",
+        "digital_availability": "esevai"
+      },
+      {
+        "document_name_en": "Joint Declaration Signed by Parents & Student",
+        "document_name_ta": "பெற்றோர் மற்றும் மாணவர் கையொப்பமிட்ட உறுதிமொழிப் படிவம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Self / Notary",
+        "issuing_authority_ta": "சுய உறுதிமொழி",
+        "how_to_obtain_en": "Download from TNEA portal",
+        "how_to_obtain_ta": "TNEA இணையதளத்தில் பதிவிறக்கம் செய்யலாம்",
+        "digital_availability": "online"
+      },
+      {
+        "document_name_en": "Smart Ration Card / Family Card",
+        "document_name_ta": "ஸ்மார்ட் குடும்ப அட்டை",
+        "is_mandatory": true,
+        "issuing_authority_en": "Civil Supplies Department",
+        "issuing_authority_ta": "குடிமைப் பொருள் வழங்கல் துறை",
+        "how_to_obtain_en": "Ration card copy",
+        "how_to_obtain_ta": "ரேஷன் அட்டை நகல்",
+        "digital_availability": "esevai"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Obtain Certificate from e-Sevai",
+        "title_ta": "இ-சேவை மையத்தில் சான்றிதழ் பெறுதல்",
+        "description_en": "Submit application at e-Sevai with family educational status proof.",
+        "description_ta": "இ-சேவை மையத்தில் முதல் பட்டதாரி சான்றிதழுக்கு விண்ணப்பித்து பெறவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Submit in Counseling (TNEA)",
+        "title_ta": "கலந்தாய்வில் சமர்ப்பித்தல்",
+        "description_en": "Upload certificate during engineering or medical single window counseling.",
+        "description_ta": "பொறியியல் அல்லது மருத்துவ கலந்தாய்வின் போது இச்சான்றிதழை பதிவேற்றவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Tuition Exemption at College",
+        "title_ta": "கல்லூரியில் கட்டண விலக்கு பெறுதல்",
+        "description_en": "College will waive the tuition fee and claim reimbursement directly from government.",
+        "description_ta": "கல்லூரி உங்கள் கல்விக் கட்டணத்தை விலக்கி, அரசிடம் இருந்து பெற்றுக் கொள்ளும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_CM_TALENT_SCHOLARSHIP_007",
+    "slug": "chief-ministers-talent-search-scholarship",
+    "official_name_en": "Chief Minister Talent Search Examination Scholarship Scheme",
+    "name_ta": "முதலமைச்சரின் திறனாய்வு தேர்வு கல்வி உதவித்தொகை திட்டம்",
+    "short_description_en": "₹1,000 per month (₹12,000 per year) for school students studying in 11th and 12th standard selected through the state-level CM Talent Search Examination.",
+    "short_description_ta": "11 மற்றும் 12-ம் வகுப்பு அரசுப் பள்ளி மாணவர்களுக்கு தமிழ்நாடு அரசு நடத்தும் முதலமைச்சரின் திறனாய்வு தேர்வு மூலம் மாதம் ₹1,000 (ஆண்டுக்கு ₹12,000) உதவித்தொகை.",
+    "detailed_description_en": "Under this scheme, 1,000 boys and 1,000 girls from Tamil Nadu government schools are selected each year through a competitive examination conducted by DGE in Class 11. Selected students receive ₹1,000/month for 10 months in Class 11 and 10 months in Class 12, totaling ₹20,000 across 2 academic years.",
+    "detailed_description_ta": "அரசுப் பள்ளிகளில் 11-ம் வகுப்பு படிக்கும் மாணவ, மாணவிகளுக்கு அரசுத் தேர்வுகள் இயக்ககம் நடத்தும் திறனாய்வு தேர்வு மூலம் 1,000 மாணவர்கள் மற்றும் 1,000 மாணவிகள் தேர்வு செய்யப்பட்டு, மாதம் ₹1,000 வீதம் 2 ஆண்டுகளுக்கு மொத்தம் ₹20,000 உதவித்தொகை வழங்கப்படுகிறது.",
+    "category": "education",
+    "subcategory": "school_scholarship",
+    "department_id": "DEPT_COLLECTORATE_RMD",
+    "government_level": "state",
+    "target_beneficiaries": "School Students, 11th Standard Students, 12th Standard Students, Government School Students, Scholarship",
+    "geographic_scope": "Tamil Nadu",
+    "financial_benefit_amount": 1000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "monthly",
+    "financial_benefit_desc_en": "₹1,000 per month credited directly to the student bank account.",
+    "financial_benefit_desc_ta": "மாதம் ₹1,000 வீதம் மாணவர் வங்கிக் கணக்கில் நேரடியாக வரவு வைக்கப்படும்.",
+    "non_financial_benefit_en": "State-level merit certificate.",
+    "non_financial_benefit_ta": "மாநில அளவிலான திறமைச் சான்றிதழ்.",
+    "application_method": "offline",
+    "official_application_url": "https://dge.tn.gov.in/",
+    "official_portal_url": "https://dge.tn.gov.in/",
+    "application_fees": "Free / இலவசம்",
+    "source_name": "Directorate of Government Examinations (DGE), School Education Department, Tamil Nadu",
+    "source_url": "https://dge.tn.gov.in/",
+    "last_verified_date": "2026-10-22",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "is_student",
+        "operator": "==",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be studying in 11th standard in a government or government-aided school",
+        "description_ta": "அரசு அல்லது அரசு உதவிபெறும் பள்ளியில் 11-ம் வகுப்பு பயிலும் மாணவராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "exam_qualification",
+        "operator": "==",
+        "value": "merit_list",
+        "is_mandatory": true,
+        "description_en": "Must qualify in the CM Talent Search Examination conducted by DGE",
+        "description_ta": "அரசு நடத்தும் திறனாய்வு தேர்வில் தேர்ச்சி பெற வேண்டும்"
+      }
+    ],
+    "documents": [
+      {
+        "document_name_en": "10th Standard Marksheet",
+        "document_name_ta": "10-ம் வகுப்பு மதிப்பெண் சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "DGE Tamil Nadu",
+        "issuing_authority_ta": "அரசுத் தேர்வுகள் இயக்ககம்",
+        "how_to_obtain_en": "From School",
+        "how_to_obtain_ta": "பள்ளியிலிருந்து",
+        "digital_availability": "digilocker"
+      },
+      {
+        "document_name_en": "School Bonafide Certificate",
+        "document_name_ta": "பள்ளி பயிலும் சான்றிதழ்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Headmaster",
+        "issuing_authority_ta": "பள்ளி தலைமை ஆசிரியர்",
+        "how_to_obtain_en": "From School HM",
+        "how_to_obtain_ta": "தலைமை ஆசிரியர்",
+        "digital_availability": "offline"
+      },
+      {
+        "document_name_en": "Student Bank Account Details",
+        "document_name_ta": "மாணவர் வங்கிக் கணக்கு புத்தகம்",
+        "is_mandatory": true,
+        "issuing_authority_en": "Bank Branch",
+        "issuing_authority_ta": "வங்கி",
+        "how_to_obtain_en": "Bank passbook",
+        "how_to_obtain_ta": "வங்கி பாஸ்புக்",
+        "digital_availability": "offline"
+      }
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title_en": "Apply through School Headmaster",
+        "title_ta": "பள்ளி தலைமை ஆசிரியர் மூலம் விண்ணப்பித்தல்",
+        "description_en": "Submit exam registration form at your government school in Class 11.",
+        "description_ta": "11-ம் வகுப்பு தொடக்கத்தில் பள்ளி மூலம் திறனாய்வு தேர்வுக்கு பதிவு செய்யவும்."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Appear for Examination",
+        "title_ta": "தேர்வெழுதுதல்",
+        "description_en": "Appear for the 200-mark objective test conducted across taluk centers.",
+        "description_ta": "தாலுகா தேர்வு மையத்தில் நடத்தப்படும் திறனாய்வு தேர்வை எழுதவும்."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Monthly Scholarship Credit",
+        "title_ta": "மாதாந்திர உதவித்தொகை பெறுதல்",
+        "description_en": "Merit list students receive ₹1,000/month credited directly via ECS.",
+        "description_ta": "தேர்வு பெறும் மாணவர்களுக்கு மாதம் ₹1,000 வங்கிக் கணக்கில் வரவு வைக்கப்படும்."
+      }
+    ],
+    "districts": [
+      "Ramanathapuram",
+      "Nagapattinam"
+    ]
+  },
+  {
+    "id": "TN_NGP_SALT_001",
+    "slug": "vedaranyam-salt-pan-workers-welfare-scheme",
+    "official_name_en": "Vedaranyam Marine Salt Pan Workers Seasonal Welfare Relief",
+    "name_ta": "வேதாரண்யம் கடல் உப்பு உற்பத்தியாளர் & தொழிலாளர் பாதுகாப்புத் திட்டம்",
+    "short_description_en": "Special seasonal relief of ₹5,000 and safety protective equipment for salt pan laborers in Vedaranyam during monsoon non-working months.",
+    "short_description_ta": "வடகிழக்கு பருவமழை காலத்தில் வேதாரண்யம் உப்பள தொழிலாளர்களுக்கு ₹5,000 சிறப்பு நிவாரணம் மற்றும் பாதுகாப்பு உபகரணங்கள் வழங்கும் திட்டம்.",
+    "detailed_description_en": "Administered by the Department of Labor Welfare and Nagapattinam District Administration for unorganized marine salt pan workers registered in Vedaranyam taluk. During the heavy northeast monsoon when salt crystallization ceases, registered workers receive direct bank transfers of ₹5,000, specialized gum boots, UV-protective eyewear, and rain gear.",
+    "detailed_description_ta": "நாகப்பட்டினம் மாவட்டம் வேதாரண்யம் தாலுகாவில் உள்ள பதிவுசெய்யப்பட்ட உப்பளத் தொழிலாளர்களுக்கு வடகிழக்குப் பருவமழைக் காலத்தில் உப்பள வேலைகள் நிறுத்தப்படும் போது ₹5,000 வங்கிக் கணக்கில் நேரடியாக வழங்கப்படுகிறது. மேலும் கவச காலணிகள் (Gum Boots) மற்றும் பாதுகாப்பு கண்ணாடிகள் வழங்கப்படுகின்றன.",
+    "category": "employment",
+    "subcategory": "unorganized_workers",
+    "department_id": "DEPT_TALUK_VEDARANYAM",
+    "government_level": "district",
+    "target_beneficiaries": "Registered marine salt pan laborers residing in Vedaranyam Taluk, Nagapattinam",
+    "geographic_scope": "Nagapattinam",
+    "districts": [
+      "Nagapattinam"
+    ],
+    "financial_benefit_amount": 5000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "annual_monsoon",
+    "financial_benefit_desc_en": "₹5,000 one-time seasonal assistance during monsoon cessation of salt production.",
+    "financial_benefit_desc_ta": "பருவமழை காலத்தில் ₹5,000 நேரடி வங்கி நிதி உதவி.",
+    "non_financial_benefit_en": "Protective gumboots, safety goggles, and identity cards issued by Unorganized Workers Welfare Board.",
+    "non_financial_benefit_ta": "பாதுகாப்பு காலணிகள் மற்றும் நலவாரிய அடையாள அட்டை.",
+    "application_method": "offline",
+    "official_application_url": "https://labour.tn.gov.in/",
+    "official_portal_url": "https://nagapattinam.nic.in/",
+    "application_fees": "Free / கட்டணமில்லா சேவை",
+    "source_name": "Tamil Nadu Unorganized Workers Welfare Board & Collectorate Nagapattinam",
+    "source_url": "https://nagapattinam.nic.in/",
+    "last_verified_date": "2026-10-23",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "occupation",
+        "operator": "eq",
+        "value": "salt_pan_worker",
+        "is_mandatory": true,
+        "description_en": "Must be an active worker in Vedaranyam marine salt pans",
+        "description_ta": "வேதாரண்யம் உப்பளங்களில் பணிபுரியும் தொழிலாளியாக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "district",
+        "operator": "eq",
+        "value": "Nagapattinam",
+        "is_mandatory": true,
+        "description_en": "Must reside in Nagapattinam district (Vedaranyam taluk)",
+        "description_ta": "நாகப்பட்டினம் மாவட்டம் வேதாரண்யம் வட்டத்தில் வசிப்பவராக இருக்க வேண்டும்"
+      }
+    ],
+    "required_documents": [
+      {
+        "name_en": "Unorganized Labor Welfare Board Smart Card",
+        "name_ta": "உடலுழைப்பு தொழிலாளர் நலவாரிய அட்டை",
+        "is_mandatory": true
+      },
+      {
+        "name_en": "Aadhaar Card",
+        "name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true
+      },
+      {
+        "name_en": "Bank Passbook Copy",
+        "name_ta": "வங்கி கணக்கு புத்தக நகல்",
+        "is_mandatory": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title_en": "Registration",
+        "title_ta": "பதிவு செய்தல்",
+        "desc_en": "Register in Tamil Nadu Unorganized Workers Welfare Board at Vedaranyam Taluk e-Sevai counter."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Verification",
+        "title_ta": "சரிபார்ப்பு",
+        "desc_en": "Village Administrative Officer (VAO) verifies salt production employment record."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Direct Benefit Transfer",
+        "title_ta": "நிவாரணம் பெறுதல்",
+        "desc_en": "Seasonal relief ₹5,000 credited directly to beneficiary's Aadhaar-linked bank account."
+      }
+    ]
+  },
+  {
+    "id": "TN_NGP_DELTA_002",
+    "slug": "cauvery-tail-end-delta-pulse-package",
+    "official_name_en": "Cauvery Tail-end Delta Special Pulse & Soil Health Package",
+    "name_ta": "காவிரி கடைமடைப் பாசனக் குறுவை/சம்பா பயிர் பாதுகாப்பு தொகுப்புத் திட்டம்",
+    "short_description_en": "50% subsidized certified seeds (Blackgram/Greengram) and bio-inputs for tail-end delta farmers in Nagapattinam.",
+    "short_description_ta": "கடைமடை பாசன விவசாயிகளுக்கு 50% மானியத்தில் உளுந்து/பச்சைப்பயறு சான்று பெற்ற விதைகள் மற்றும் நுண்ணூட்டச் சத்துகள் வழங்கும் திட்டம்.",
+    "detailed_description_en": "Launched by Tamil Nadu Department of Agriculture for farmers in tail-end Cauvery delta taluks (Nagapattinam, Kilvelur, Thirukuvalai, Vedaranyam). To maximize farm income in water-stressed coastal delta soil, farmers receive certified high-yielding VBN-8 Blackgram seeds, rhizobium bio-fertilizers, and foliar spray micro-nutrients at 50% subsidized cost via Agricultural Extension Centres.",
+    "detailed_description_ta": "காவிரி கடைமடைப் பாசனப் பகுதிகளான நாகப்பட்டினம், கீழ்வேளூர், திருக்குவளை, வேதாரண்யம் விவசாயிகளுக்கு குறைந்த பாசன நீரில் அதிக விளைச்சல் தரும் உளுந்து, பாசிப்பயறு சான்று பெற்ற விதைகள் மற்றும் நுண்ணூட்ட உரங்கள் 50% மானிய விலையில் வேளாண்மை விரிவாக்க மையங்கள் மூலம் வழங்கப்படுகின்றன.",
+    "category": "agriculture",
+    "subcategory": "crop_inputs",
+    "department_id": "DEPT_AGRI_NGP",
+    "government_level": "state",
+    "target_beneficiaries": "Paddy and pulse farmers in Nagapattinam District",
+    "geographic_scope": "Nagapattinam",
+    "districts": [
+      "Nagapattinam"
+    ],
+    "financial_benefit_amount": 3500.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "per_season",
+    "financial_benefit_desc_en": "Up to ₹3,500 input subsidy per acre on certified seeds and liquid bio-fertilizers.",
+    "financial_benefit_desc_ta": "ஏக்கருக்கு ₹3,500 மதிப்புள்ள சான்று விதைகள் மற்றும் இடுபொருட்கள் 50% மானியத்தில்.",
+    "non_financial_benefit_en": "Free soil health testing and mobile advisory from Tamil Nadu Agricultural University extension team.",
+    "non_financial_benefit_ta": "இலவச மண் பரிசோதனை மற்றும் வேளாண் விஞ்ஞானிகளின் தொழில்நுட்ப ஆலோசனை.",
+    "application_method": "both",
+    "official_application_url": "https://www.tnagrisnet.tn.gov.in/",
+    "official_portal_url": "https://nagapattinam.nic.in/departments/agriculture/",
+    "application_fees": "Free application / 50% seed cost only",
+    "source_name": "Department of Agriculture and Farmers Welfare, Tamil Nadu",
+    "source_url": "https://agritech.tnau.ac.in/",
+    "last_verified_date": "2026-10-23",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "is_farmer",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be an active cultivating farmer in Nagapattinam district",
+        "description_ta": "நாகப்பட்டினம் மாவட்டத்தில் சாகுபடி செய்யும் விவசாயியாக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "district",
+        "operator": "eq",
+        "value": "Nagapattinam",
+        "is_mandatory": true,
+        "description_en": "Cultivating land must be located in Nagapattinam district",
+        "description_ta": "விவசாய நிலம் நாகப்பட்டினம் மாவட்டத்தில் அமைந்திருக்க வேண்டும்"
+      }
+    ],
+    "required_documents": [
+      {
+        "name_en": "Chitta / Adangal copy for current season",
+        "name_ta": "சிட்டா / அடங்கல் நகல்",
+        "is_mandatory": true
+      },
+      {
+        "name_en": "Aadhaar Card",
+        "name_ta": "ஆதார் அட்டை",
+        "is_mandatory": true
+      },
+      {
+        "name_en": "Bank Account Passbook",
+        "name_ta": "வங்கி கணக்கு புத்தகம்",
+        "is_mandatory": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title_en": "Apply Online or at AEC",
+        "title_ta": "விண்ணப்பம் செய்தல்",
+        "desc_en": "Visit your local Block Agricultural Extension Centre (Nagapattinam / Kilvelur / Vedaranyam) or apply via Uzhavan App."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Document Verification",
+        "title_ta": "ஆவண சரிபார்ப்பு",
+        "desc_en": "Assistant Agriculture Officer (AAO) verifies land records and crop cultivation details."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Seed & Input Distribution",
+        "title_ta": "விதைகள் பெறுதல்",
+        "desc_en": "Collect certified subsidized seeds directly from the extension depot with biometric confirmation."
+      }
+    ]
+  },
+  {
+    "id": "TN_NGP_FISH_003",
+    "slug": "nagapattinam-deep-sea-tuna-long-liner-subsidy",
+    "official_name_en": "Nagapattinam Deep-Sea Tuna Fishing Boat Conversion Scheme",
+    "name_ta": "நாகப்பட்டினம் ஆழ்கடல் மீன்பிடி படகு மாற்றமைப்பு மானியத் திட்டம்",
+    "short_description_en": "Financial assistance of up to ₹15 Lakhs (50% subsidy) for Nagapattinam marine fishermen transitioning to deep-sea tuna long-liners.",
+    "short_description_ta": "நாகப்பட்டினம் கடலோர மீனவர்கள் ஆழ்கடல் சூரை மீன்பிடிப்புக்கு மாற ₹15 லட்சம் வரை (50% அரசு மானியம்) வழங்கும் திட்டம்.",
+    "detailed_description_en": "Supported by the Government of Tamil Nadu and Pradhan Mantri Matsya Sampada Yojana (PMMSY). Enables marine fishermen in Nagapattinam, Akkaraipettai, and Vedaranyam to modernize traditional mechanized boats or purchase new deep-sea tuna long-liners equipped with modern acoustic fish finders, GPS, insulated ice holds, and satellite communication transponders.",
+    "detailed_description_ta": "பாரம்பரிய விசைப்படகு மீனவர்கள் ஆழ்கடல் பகுதிக்குச் சென்று சூரை மீன்களைப் பிடிக்க 50% அரசு மானியத்துடன் கூடிய ஆழ்கடல் படகுகள், ஜிபிஎஸ் கருவிகள் மற்றும் சாட்டிலைட் தகவல் தொடர்பு சாதனங்கள் வழங்கும் திட்டம்.",
+    "category": "fisheries",
+    "subcategory": "boat_modernization",
+    "department_id": "DEPT_FISH_NGP",
+    "government_level": "state",
+    "target_beneficiaries": "Active traditional and mechanized marine fishermen in Nagapattinam district",
+    "geographic_scope": "Nagapattinam",
+    "districts": [
+      "Nagapattinam"
+    ],
+    "financial_benefit_amount": 1500000.0,
+    "financial_benefit_currency": "INR",
+    "benefit_frequency": "one_time_capital",
+    "financial_benefit_desc_en": "50% capital subsidy up to ₹15 Lakhs for deep-sea tuna long-liner vessels.",
+    "financial_benefit_desc_ta": "ஆழ்கடல் படகு மற்றும் உபகரணங்களுக்கு ₹15 லட்சம் வரை 50% மூலதன மானியம்.",
+    "non_financial_benefit_en": "Free oceanic navigation and tuna handling training at Central Institute of Fisheries Nautical and Engineering Training (CIFNET).",
+    "non_financial_benefit_ta": "சிப்நெட் நிறுவனம் மூலம் ஆழ்கடல் வழிசெலுத்தல் மற்றும் தொழில்நுட்ப பயிற்சி.",
+    "application_method": "offline",
+    "official_application_url": "https://fisheries.tn.gov.in/",
+    "official_portal_url": "https://nagapattinam.nic.in/",
+    "application_fees": "Free application",
+    "source_name": "Department of Fisheries and Fishermen Welfare, Tamil Nadu",
+    "source_url": "https://fisheries.tn.gov.in/",
+    "last_verified_date": "2026-10-23",
+    "verification_status": "verified",
+    "is_active": true,
+    "missing_information_notes": null,
+    "eligibility_rules": [
+      {
+        "rule_key": "is_marine_fisherman",
+        "operator": "eq",
+        "value": "true",
+        "is_mandatory": true,
+        "description_en": "Must be an active marine fisherman registered in Nagapattinam coastal cooperative",
+        "description_ta": "நாகப்பட்டினம் மாவட்ட கடலோர மீனவர் கூட்டுறவு சங்கத்தில் உறுப்பினராக இருக்க வேண்டும்"
+      },
+      {
+        "rule_key": "district",
+        "operator": "eq",
+        "value": "Nagapattinam",
+        "is_mandatory": true,
+        "description_en": "Must be a resident of Nagapattinam coastal taluks",
+        "description_ta": "நாகப்பட்டினம் கடலோர வட்டங்களில் வசிப்பவராக இருக்க வேண்டும்"
+      }
+    ],
+    "required_documents": [
+      {
+        "name_en": "Marine Fishermen Biometric Identity Card",
+        "name_ta": "கடல்சார் மீனவர் பயோமெட்ரிக் அடையாள அட்டை",
+        "is_mandatory": true
+      },
+      {
+        "name_en": "Fishermen Cooperative Society Membership Passbook",
+        "name_ta": "மீனவர் கூட்டுறவு சங்க உறுப்பினர் புத்தகம்",
+        "is_mandatory": true
+      },
+      {
+        "name_en": "Bank Loan Sanction Letter / Contribution Proof",
+        "name_ta": "வங்கி கடன் ஒப்புதல் கடிதம்",
+        "is_mandatory": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title_en": "Submit Application",
+        "title_ta": "விண்ணப்பம் சமர்ப்பித்தல்",
+        "desc_en": "Submit form to the Joint Director of Fisheries, Collectorate Campus, Nagapattinam."
+      },
+      {
+        "step_number": 2,
+        "title_en": "Technical Scrutiny",
+        "title_ta": "தொழில்நுட்ப ஆய்வு",
+        "desc_en": "District Level Approval Committee scrutinizes vessel specifications and safety equipment."
+      },
+      {
+        "step_number": 3,
+        "title_en": "Subsidy Release",
+        "title_ta": "மானியம் விடுவித்தல்",
+        "desc_en": "Subsidy credited directly into the boatbuilder / applicant's escrow bank account."
+      }
+    ]
+  }
+]
