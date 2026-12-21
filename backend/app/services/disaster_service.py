@@ -10,7 +10,10 @@ logger = logging.getLogger(__name__)
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SHELTERS_FILE = os.path.join(BASE_DIR, "data", "verified_safe_shelters.json")
 ALERTS_FILE = os.path.join(BASE_DIR, "data", "verified_disaster_alerts.json")
-DELIVERY_LOGS_FILE = os.path.join(BASE_DIR, "data", "alert_delivery_logs.json")
+if os.getenv("VERCEL"):
+    DELIVERY_LOGS_FILE = "/tmp/alert_delivery_logs.json"
+else:
+    DELIVERY_LOGS_FILE = os.path.join(BASE_DIR, "data", "alert_delivery_logs.json")
 
 def haversine_distance(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     """Calculate the great-circle distance between two points in kilometers."""

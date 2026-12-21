@@ -3,7 +3,11 @@ from pathlib import Path
 from typing import Optional
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_DB_PATH = (BASE_DIR / "citizen_assistant.db").as_posix()
+# Vercel serverless filesystem is read-only except /tmp; use /tmp for SQLite fallback on Vercel
+if os.getenv("VERCEL"):
+    DEFAULT_DB_PATH = "/tmp/citizen_assistant.db"
+else:
+    DEFAULT_DB_PATH = (BASE_DIR / "citizen_assistant.db").as_posix()
 
 # Load backend/.env if python-dotenv is available (real env vars take precedence)
 try:
