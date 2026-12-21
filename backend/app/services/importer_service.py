@@ -32,6 +32,10 @@ def seed_verified_data_if_empty(db: Session) -> Dict[str, int]:
     if not os.path.exists(data_dir):
         data_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
     
+    def _filter_cols(model_cls, data: Dict[str, Any]) -> Dict[str, Any]:
+        valid_cols = {c.name for c in model_cls.__table__.columns}
+        return {k: v for k, v in data.items() if k in valid_cols}
+
     # 1. Departments
     if db.query(Department).count() == 0:
         dept_file = os.path.join(data_dir, "verified_departments.json")
@@ -39,8 +43,7 @@ def seed_verified_data_if_empty(db: Session) -> Dict[str, int]:
             with open(dept_file, "r", encoding="utf-8") as f:
                 depts_data = json.load(f)
                 for item in depts_data:
-                    dept = Department(**item)
-                    db.add(dept)
+                    db.add(Department(**_filter_cols(Department, item)))
                 db.commit()
                 stats["departments"] = len(depts_data)
                 
@@ -51,8 +54,7 @@ def seed_verified_data_if_empty(db: Session) -> Dict[str, int]:
             with open(srv_file, "r", encoding="utf-8") as f:
                 srv_data = json.load(f)
                 for item in srv_data:
-                    srv = GovernmentService(**item)
-                    db.add(srv)
+                    db.add(GovernmentService(**_filter_cols(GovernmentService, item)))
                 db.commit()
                 stats["services"] = len(srv_data)
 
@@ -63,8 +65,7 @@ def seed_verified_data_if_empty(db: Session) -> Dict[str, int]:
             with open(grv_file, "r", encoding="utf-8") as f:
                 grv_data = json.load(f)
                 for item in grv_data:
-                    grv = GrievanceRoute(**item)
-                    db.add(grv)
+                    db.add(GrievanceRoute(**_filter_cols(GrievanceRoute, item)))
                 db.commit()
                 stats["grievance_routes"] = len(grv_data)
 
@@ -74,11 +75,8 @@ def seed_verified_data_if_empty(db: Session) -> Dict[str, int]:
         if os.path.exists(alt_file):
             with open(alt_file, "r", encoding="utf-8") as f:
                 alt_data = json.load(f)
-                alt_cols = {c.name for c in DisasterAlert.__table__.columns}
                 for item in alt_data:
-                    filtered_item = {k: v for k, v in item.items() if k in alt_cols}
-                    alt = DisasterAlert(**filtered_item)
-                    db.add(alt)
+                    db.add(DisasterAlert(**_filter_cols(DisasterAlert, item)))
                 db.commit()
                 stats["disaster_alerts"] = len(alt_data)
 
@@ -89,8 +87,7 @@ def seed_verified_data_if_empty(db: Session) -> Dict[str, int]:
             with open(ec_file, "r", encoding="utf-8") as f:
                 ec_data = json.load(f)
                 for item in ec_data:
-                    ec = EmergencyContact(**item)
-                    db.add(ec)
+                    db.add(EmergencyContact(**_filter_cols(EmergencyContact, item)))
                 db.commit()
                 stats["emergency_contacts"] = len(ec_data)
 
@@ -105,19 +102,17 @@ def seed_verified_data_if_empty(db: Session) -> Dict[str, int]:
                     docs_data = item.pop("documents", [])
                     steps_data = item.pop("steps", [])
                     
-                    scheme = Scheme(**item)
+                    scheme = Scheme(**_filter_cols(Scheme, item))
                     db.add(scheme)
                     db.flush()
                     
                     for r in rules_data:
                         r["scheme_id"] = scheme.id
-                        rule_obj = SchemeEligibilityRule(**r)
-                        db.add(rule_obj)
+                        db.add(SchemeEligibilityRule(**_filter_cols(SchemeEligibilityRule, r)))
                         
                     for d in docs_data:
                         d["scheme_id"] = scheme.id
-                        doc_obj = SchemeDocument(**d)
-                        db.add(doc_obj)
+                        db.add(SchemeDocument(**_filter_cols(SchemeDocument, d)))
                         
                     for s in steps_data:
                         s["scheme_id"] = scheme.id

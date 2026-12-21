@@ -89,18 +89,24 @@
   },
   {
     "id": "GRV_NGP_JAMABANDI",
-    "district": "Nagapattinam",
-    "name_en": "Nagapattinam Collectorate Monday Public Grievance Day",
-    "name_ta": "நாகப்பட்டினம் மாவட்ட ஆட்சியர் திங்கட்கிழமை மக்கள் குறைதீர்க்கும் நாள்",
-    "channel_type": "physical",
+    "channel_name_en": "Nagapattinam Collectorate Monday Public Grievance Day",
+    "channel_name_ta": "நாகப்பட்டினம் மாவட்ட ஆட்சியர் திங்கட்கிழமை மக்கள் குறைதீர்க்கும் நாள்",
+    "authority_name_en": "District Collector, Nagapattinam",
+    "authority_name_ta": "மாவட்ட ஆட்சியர், நாகப்பட்டினம்",
+    "toll_free_number": "04365-252700",
+    "alternate_phone": "1100",
+    "portal_url": "https://cmhelpline.tnega.org/",
+    "submission_method": "in_person",
     "description_en": "Direct public grievance hearing presided over by the District Collector every Monday. Citizens can submit petitions directly to the Collector for swift resolution by district-level heads of departments.",
     "description_ta": "ஒவ்வொரு திங்கட்கிழமையும் மாவட்ட ஆட்சியர் தலைமையில் நடைபெறும் மக்கள் குறைதீர்க்கும் கூட்டம். குடிமக்கள் தங்கள் கோரிக்கை மனுக்களை நேரடியாக ஆட்சியரிடம் சமர்ப்பித்து உரிய துறை மூலம் தீர்வு பெறலாம்.",
-    "target_issues": "PDS smart card, patta transfer, social security pensions, crop damage compensation, coastal fisheries issues",
+    "expected_resolution_days": 30,
+    "how_to_submit_en": "Submit written petition on Monday morning at the District Collectorate Main Meeting Hall, Nagapattinam. Target issues: PDS smart card, patta transfer, pensions, crop damage, coastal fisheries issues.",
+    "how_to_submit_ta": "திங்கட்கிழமை காலை நாகப்பட்டினம் மாவட்ட ஆட்சியர் அலுவலக கூட்டரங்கில் மனு அளிக்கவும். கணினிமயமாக்கப்பட்ட ஒப்புகை சீட்டு வழங்கப்படும்.",
+    "tips_en": "Carry supporting documents (smart card / patta / application receipt) and phone number for SMS tracking.",
+    "tips_ta": "குடும்ப அட்டை / பட்டா / முந்தைய மனு நகல் மற்றும் தொலைபேசி எண்ணுடன் வரவும்.",
     "office_location": "District Collectorate Main Meeting Hall, Public Office Road, Nagapattinam",
     "operational_schedule": "Every Monday: 10:00 AM - 1:30 PM",
-    "helpline_or_url": "04365-252700 / https://cmhelpline.tnega.org/",
-    "tracking_method": "Printed Computerized Acknowledgment Slip with Petition ID",
-    "escalation_level": "District Collector / Special Deputy Collector (Social Security)",
-    "resolution_time_days": 30
+    "is_active": true,
+    "district": "Nagapattinam"
   }
 ]
